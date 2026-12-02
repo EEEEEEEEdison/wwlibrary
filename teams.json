@@ -3,7 +3,7 @@
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
   "totalTeams": 50,
-  "totalCodes": 75,
+  "totalCodes": 76,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -1483,7 +1483,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 6,
+      "totalCodes": 7,
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -1649,6 +1649,31 @@
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
           "downloadCount": 32,
           "downloadCountOffset": 13
+        },
+        {
+          "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "name": "绯洛穗_0链海墟上半轮切轴",
+          "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n绯洛穗海墟上半轮切轴：穗穗起手，快切后由绯雪接爆发。启动间隔可在绯雪主控代码开头调整。\n为应对海墟换波和受击，加入绯雪满寒意判定、空中二段 E 受打断时的限次重试、R2 前锁敌，以及穗穗开完大且满协奏才切洛瑟菈。遇到石头人等高干扰敌人，仍有较大概率断轴；建议重开或在干扰较少的关卡使用。\n",
+          "author": "笑嘻Biss",
+          "version": "1.0.5",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 52415,
+          "sizeFormatted": "51.19 KB",
+          "timestamp": 1796221665,
+          "modifiedAt": "2026-12-02T14:27:45.000Z",
+          "scenes": [
+            "海墟上半"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "downloadCount": 0
         }
       ]
     },
