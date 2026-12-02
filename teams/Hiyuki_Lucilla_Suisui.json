@@ -145,33 +145,32 @@
       "downloadCount": 12
     },
     {
-      "filename": "绯洛穗 0链绯雪 长按封顶优化_笑嘻Biss_1.0.4.zip",
-      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
-      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
-      "name": "绯洛穗 0链绯雪 长按封顶优化",
-      "description": "【场景】矩阵、海墟上半、海墟下半、深塔\n【难度】低容错\n\n【说明】\n1. 基于 1.0.3 继续修「R1 前重击后多打普攻」：回退 v2/v3 的检测改动（判断前抓帧、盯回路图标、pre_lib_heavy_done），改成减少单次长按时间。\n2. 做法：hold_attack_until_lib 单次按住封顶 HEAVY_HOLD_MAX=2.8 秒 → 松手 → 只轮询 R、不按任何键（wait_lib_quiet，上限 2.5 秒）→ 等不到 R 再按下一轮。\n3. 松手落在重击起手后、重击结束前约 1.8 秒，重击后摇结束时手上没有攻击输入，不会接普攻；R 亮起再按 R1。\n4. 参数敏感：重击后仍多 A 就把 HEAVY_HOLD_MAX 调到 2.6/2.4；R1 变慢或重击打不出就调到 3.0 以上。空手入场（无心念）会多按 1–2 轮，属预期。\n5. 保留 0 链 4 刀路线（启动轴 + 循环轴）；Lucilla.py / Suisui.py 未改。\n",
+      "filename": "0链绯洛穗三居合轮切轴_笑嘻Biss_1.0.6.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
+      "name": "0链绯洛穗三居合轮切轴",
+      "description": "【场景】矩阵、深塔、海墟下半\n【难度】高容错\n\n【说明】\n0链绯洛穗三居合轮切轴，保留原矩阵开场和绯雪 R2 放法。推荐站位：一号位穗穗、二号位洛瑟菈、三号位绯雪；绯雪共鸣效率 120% 以上为历史实测参考，不是最低要求。\n1.0.6 新增三项保底：穗穗循环确认 R 放完且实测满协奏后才切洛瑟菈；绯雪二段 E 后仍在空中且 E 可用时补一次；绯雪落地且满寒意后先 A，松键 0.10 秒再闪避，最多试两次，确认架势或出刀才继续三居合。\n寒意未满超过 5 秒仍按原规则切人，不盲打。面对乱跑或频繁打断的敌人仍可能断轴。\n",
       "author": "笑嘻Biss",
-      "version": "1.0.4",
+      "version": "1.0.6",
       "team": "Hiyuki, Lucilla, Suisui",
       "members": [
         "Hiyuki",
         "Lucilla",
         "Suisui"
       ],
-      "size": 38885,
-      "sizeFormatted": "37.97 KB",
-      "timestamp": 1795435478,
-      "modifiedAt": "2026-11-23T12:04:38.000Z",
+      "size": 50697,
+      "sizeFormatted": "49.51 KB",
+      "timestamp": 1796221717,
+      "modifiedAt": "2026-12-02T14:28:37.000Z",
       "scenes": [
         "矩阵",
-        "海墟上半",
-        "海墟下半",
-        "深塔"
+        "深塔",
+        "海墟下半"
       ],
-      "difficulty": "低容错",
-      "assetName": "Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
+      "difficulty": "高容错",
+      "assetName": "Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
       "downloadCount": 32,
-      "downloadCountOffset": 13
+      "downloadCountOffset": 32
     },
     {
       "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
