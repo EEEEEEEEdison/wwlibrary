@@ -862,7 +862,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -902,7 +902,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Carlotta_Buling_Zhezhi_1.0.0_82251389.zip",
-          "downloadCount": 22
+          "downloadCount": 23
         }
       ]
     },
@@ -1511,7 +1511,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_fa0b513b.zip",
-          "downloadCount": 25
+          "downloadCount": 27
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
@@ -1538,7 +1538,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.1_db9e4ea4.zip",
-          "downloadCount": 20
+          "downloadCount": 21
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -1565,7 +1565,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.1.1_bd9ac058.zip",
-          "downloadCount": 23
+          "downloadCount": 24
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -2614,7 +2614,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Lily_Suoming_1.0.3_10b673c8.zip",
-          "downloadCount": 54,
+          "downloadCount": 56,
           "downloadCountOffset": 29
         }
       ]
@@ -2654,7 +2654,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Carlotta_Shorekeeper_Zhezhi_1.0.1_8254047d.zip",
-          "downloadCount": 16,
+          "downloadCount": 17,
           "downloadCountOffset": 1
         }
       ]
