@@ -292,7 +292,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_2.0.0_88147600.zip",
-          "downloadCount": 25
+          "downloadCount": 26
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_3.1.0.zip",
@@ -319,7 +319,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_3.1.0_9aa4917a.zip",
-          "downloadCount": 48
+          "downloadCount": 50
         },
         {
           "filename": "愛琳莫_奉眠_1.0.0.zip",
@@ -1511,7 +1511,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_fa0b513b.zip",
-          "downloadCount": 29
+          "downloadCount": 30
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
@@ -1565,7 +1565,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.1.1_bd9ac058.zip",
-          "downloadCount": 25
+          "downloadCount": 26
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -1646,7 +1646,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
-          "downloadCount": 37,
+          "downloadCount": 42,
           "downloadCountOffset": 32
         },
         {
@@ -2732,7 +2732,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     }
