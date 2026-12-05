@@ -387,7 +387,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_1.0.0_431bee21.zip",
-          "downloadCount": 18
+          "downloadCount": 19
         },
         {
           "filename": "Augusta_Iuno_Shorekeeper_楽山_2.0.0.zip",
@@ -1221,7 +1221,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Chisa_Suisui_Yangyang_Xuanling_2.0.0_48f58585.zip",
-          "downloadCount": 26
+          "downloadCount": 27
         }
       ]
     },
@@ -1337,7 +1337,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_c1ce0708.zip",
-          "downloadCount": 31
+          "downloadCount": 32
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -1364,7 +1364,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.0_c5844abc.zip",
-          "downloadCount": 16
+          "downloadCount": 17
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -1391,7 +1391,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_ed0ec4de.zip",
-          "downloadCount": 22
+          "downloadCount": 23
         }
       ]
     },
@@ -1792,7 +1792,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Jinhsi_Shorekeeper_1.1.0_f0943b81.zip",
-          "downloadCount": 16
+          "downloadCount": 17
         }
       ]
     },
@@ -1872,7 +1872,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.0_3a2b3ce7.zip",
-          "downloadCount": 19
+          "downloadCount": 20
         },
         {
           "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.0.zip",
@@ -2117,7 +2117,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Mornye_Rebecca_1.0.0_3404b852.zip",
-          "downloadCount": 22
+          "downloadCount": 23
         }
       ]
     },
@@ -2654,7 +2654,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Carlotta_Shorekeeper_Zhezhi_1.0.1_8254047d.zip",
-          "downloadCount": 18,
+          "downloadCount": 19,
           "downloadCountOffset": 1
         }
       ]
@@ -2732,7 +2732,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
-          "downloadCount": 1
+          "downloadCount": 8
         }
       ]
     }
