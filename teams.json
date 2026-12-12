@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 50,
-  "totalCodes": 73,
+  "totalTeams": 52,
+  "totalCodes": 78,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -41,7 +41,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Baizhi_Phrolova_Verina_1.0.0_6b7e7ac6.zip",
-          "downloadCount": 38
+          "downloadCount": 45
         },
         {
           "filename": "速刷4C_奉眠_1.0.1.zip",
@@ -66,7 +66,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Baizhi_Phrolova_Verina_1.0.1_e59edcd7.zip",
-          "downloadCount": 35
+          "downloadCount": 42
         }
       ]
     },
@@ -104,7 +104,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Aemeath_Cartethyia_Denia_1.1.1_29c37d53.zip",
-          "downloadCount": 22
+          "downloadCount": 28
         }
       ]
     },
@@ -144,7 +144,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.0_552dfd89.zip",
-          "downloadCount": 25
+          "downloadCount": 37
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.0.zip",
@@ -171,7 +171,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.0_cff9805d.zip",
-          "downloadCount": 16
+          "downloadCount": 24
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.1.zip",
@@ -198,7 +198,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.1_be48a995.zip",
-          "downloadCount": 21
+          "downloadCount": 29
         }
       ]
     },
@@ -210,7 +210,7 @@
         "Lynae",
         "Mornye"
       ],
-      "totalCodes": 4,
+      "totalCodes": 5,
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Aemeath_Lynae_Mornye.json",
       "codes": [
         {
@@ -238,7 +238,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_1.0.0_c59406a7.zip",
-          "downloadCount": 26
+          "downloadCount": 36
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_1.1.0.zip",
@@ -265,7 +265,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_1.1.0_62a784a4.zip",
-          "downloadCount": 18
+          "downloadCount": 25
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_2.0.0.zip",
@@ -292,34 +292,64 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_2.0.0_88147600.zip",
-          "downloadCount": 23
+          "downloadCount": 32
         },
         {
-          "filename": "Aemeath_Lynae_Mornye_楽山_3.1.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_3.1.0_9aa4917a.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_3.1.0_9aa4917a.zip",
+          "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_3.2.0_49c797ea.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_3.2.0_49c797ea.zip",
           "name": "Aemeath_Lynae_Mornye",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n爱琳莫进阶轮椅轴优化版\n样本：61爱00琳11莫\n共效：爱弥斯125 琳奈140 莫宁260\n位置：一号位爱弥斯/莫宁 二号位琳奈 三号位莫宁/爱弥斯\n定位：【矩阵/深塔/莫宁起手时可以打海墟上半】\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。\n修复了莫宁可能R的CD未好，导致流程错误的问题\n",
+          "description": "【场景】矩阵、深塔、海墟上半、海墟下半\n【难度】椰果\n\n【说明】\n爱琳莫进阶轮椅轴优化版\n样本：61爱00琳11莫\n共效：爱弥斯125 琳奈140 莫宁260\n位置：一号位爱弥斯/莫宁 二号位琳奈 三号位莫宁/爱弥斯\n定位：【矩阵/深塔/莫宁起手时可以打海墟上半】\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。实测一圈约48~52秒。\nv3.1.0：修复了莫宁可能R的CD未好，导致流程错误的问题\nv3.2.0：莫宁R没好不再原地等，直接空中A，途中R好了再插进去放\n提醒：画面16:9、默认键位、HUD不缩放\n海墟上半使用莫宁一号位起手；该起手代码已离线检查，WWisnotOK 海墟实战待验证。\n",
           "author": "楽山",
-          "version": "3.1.0",
+          "version": "3.2.0",
           "team": "Aemeath, Lynae, Mornye",
           "members": [
             "Aemeath",
             "Lynae",
             "Mornye"
           ],
-          "size": 11031,
-          "sizeFormatted": "10.77 KB",
-          "timestamp": 1793211040,
-          "modifiedAt": "2026-10-28T18:10:40.000Z",
+          "size": 11610,
+          "sizeFormatted": "11.34 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
+            "海墟上半",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Aemeath_Lynae_Mornye_3.1.0_9aa4917a.zip",
-          "downloadCount": 43
+          "assetName": "Aemeath_Lynae_Mornye_3.2.0_49c797ea.zip",
+          "downloadCount": 58,
+          "downloadCountOffset": 56
+        },
+        {
+          "filename": "愛琳莫_奉眠_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
+          "name": "愛琳莫",
+          "description": "【场景】矩阵、深塔、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜愛彌斯／琳奈／莫寧\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【矩陣】【深塔】【海墟上半】【海墟下半】\n以上場景可完整跑完，海墟上半首輪表現較差\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 三人都要在隊，少任何一人就交回框架原生邏輯\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n\n【作者隊伍配置】\n▸ 愛彌斯（主C）\n　共鳴鏈：3\n　武器：專武 精1\n　共鳴效率：130%\n▸ 琳奈\n　共鳴鏈：0\n　武器：專武 精1\n　共鳴效率：125.2%\n▸ 莫寧\n　共鳴鏈：1\n　武器：專武 精1\n　共鳴效率：247.4%\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要，愛彌斯一段／二段大招都要放）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】莫寧起手\n▸ 莫寧：地面普攻×3 → 重擊升空 → 空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：R → E → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發（一段大招後多一下機兵強化重擊）→ 協奏滿變奏莫寧\n　接下方循環軸第一棒\n\n【循環軸】莫寧起手（愛彌斯爆發收尾變奏莫寧接回這裡）\n▸ 莫寧：（變奏入場在空中）空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：E → 切愛彌斯（不變奏）\n▸ 愛彌斯：人形普攻1—4 → 切琳奈\n▸ 琳奈：R → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發 → 協奏滿變奏莫寧\n\n【愛彌斯爆發】\n人形普攻2—4 → 處決 → 聲骸 → 一段大招 →（啟動軸才有：機兵強化重擊）→ 機兵強化技能\n→ 人形普攻2—4 → 人形強化技能 → 機兵強化重擊 → 二段大招 → 技能變身機兵\n→ 機兵普攻2—3 → 技能：啟明之音\n\n💡 二段大招要共鳴率 4 格＋同步率滿 200 才解鎖\n　一段大招 +1（變奏入場 15 秒內放再 +1）、機兵強化技能 +1、人形強化技能 +1\n　變奏沒吃到會少 1 格，二段大招放不出\n💡 變奏交棒都要協奏滿才切：頭像光圈連 2 幀且讀數 ≥ 90%，或讀數連 2 次滿\n💡 每次切人都會讀畫面確認上場的是誰，沒切上去等 HUD 回來重切，最多 2 次\n💡 處決留給愛彌斯爆發開頭，琳奈、莫寧不處決（切人時框架自動連按 F 已關閉）\n💡 琳奈回路條滿才開始蓄力，按住到重擊出手才放開，蓄力途中按聲骸\n💡 琳奈重擊出手後要先進加速狀態才跳，跳到回路條用完再下砸\n💡 莫寧空中重擊按住到協奏跳起（打中）就放開，立刻接 R 取消後搖\n💡 人形強化技能只在強化圖示亮時按，不會放成普通技能\n💡 二段大招先確認圖示真的亮才按，避免把剛轉好的一段大招放掉\n💡 二段大招演出中就連按技能，演出一結束直接變身機兵\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 莫寧重擊升空沒飛起來：重擊已出就不點、多等 1.5 秒；重擊沒出就 A 到回路條滿再試一次\n▸ 莫寧循環變奏入場不在空中：改走地面普攻×3 → 重擊升空\n▸ 莫寧空中重擊沒打中：照樣接 R，缺的協奏在交棒前補\n▸ 琳奈 R 在入場動畫中沒放出：重試 2 次；還是沒放出就在跳躍下砸後補放\n▸ 琳奈回路條沒滿：補放 E 再等一次，再沒滿就照常蓄力\n▸ 琳奈沒進加速狀態：不跳，直接往下走\n▸ 琳奈循環變奏入場的 E：連按到進冷卻才切（最多 1.8 秒）\n▸ 琳奈下砸後協奏沒滿：1.5 秒後放 E 補；讀數已到 85% 再多等 2 秒\n▸ 愛彌斯一段大招冷卻沒好：邊 A 邊等，最多 3 秒\n▸ 愛彌斯開頭沒處決到：人形強化技能前再試一次\n▸ 愛彌斯機兵強化技能圖示滅了但沒演出：重放一次\n▸ 愛彌斯人形強化技能圖示沒亮：邊 A 邊等最多 7 秒，沒亮就不按\n▸ 愛彌斯強化重擊 3.6 秒內沒亮：放開，不白按\n▸ 二段大招沒解鎖：最多補 2 輪（A → 強化技能 → 強化重擊）；補的重擊沒出就不按大招\n▸ 二段大招沒放出：照樣變身機兵 → 機兵普攻 → 啟明之音\n▸ 交棒前協奏沒滿：不切人，持續補（技能好了放技能，否則普攻），最多 15 秒，還沒滿照樣交棒\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場等怪\n　新的一場最多等 3 秒讀到怪才開打（出場演出中打不到，協奏不會漲），讀不到這次先不動\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定就按一次中鍵，等 0.3 秒讀畫面確認，還沒鎖到才再按\n　按住攻擊（蓄力／重擊）期間不按中鍵\n▸ 沒怪等下一隻\n　一般模式讀不到怪 1.5 秒、或隊伍 HUD 8 秒不見，就暫停這一棒，等下一隻最多 20 秒\n　出現後再等 1.5 秒，中鍵鎖定新目標（最多 3 下）接著打；20 秒都沒出現才收手\n▸ 自動收手\n　有血條但 4 秒鎖不到，就中斷交回框架，不空揮\n　一般模式收手後，下次從啟動軸莫寧起手\n▸ 刷 4C\n　Boss 血條 1 秒讀不到、或隊伍 HUD 8 秒不見，就收手並通知框架\n　中斷後下次從中斷的那棒接著打；愛彌斯爆發中斷時已做的不重做：\n　二段大招已解鎖直接放，一段大招已放過從機兵強化技能接\n　同一棒連續中斷 3 次改從循環軸開頭打\n▸ 新的一場判定\n　距上次動作超過 8 秒、手動關掉再開自動戰鬥、刷聲骸重開，都會從啟動軸重跑\n　任務暫停超過 10 秒，該棒作廢重來\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 琳奈不自動處決，Boss 飛起來時可以手動按 F 處決打斷，讓琳奈攢能量\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【1.0.0】\n▸ 首次發布\n━━━━━━━━━━━━━━━━━━\n",
+          "author": "奉眠",
+          "version": "1.0.0",
+          "team": "Aemeath, Lynae, Mornye",
+          "members": [
+            "Aemeath",
+            "Lynae",
+            "Mornye"
+          ],
+          "size": 52835,
+          "sizeFormatted": "51.60 KB",
+          "timestamp": 1796221612,
+          "modifiedAt": "2026-12-02T14:26:52.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔",
+            "海墟上半",
+            "海墟下半"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
+          "downloadCount": 16
         }
       ]
     },
@@ -359,34 +389,35 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_1.0.0_431bee21.zip",
-          "downloadCount": 16
+          "downloadCount": 24
         },
         {
-          "filename": "Augusta_Iuno_Shorekeeper_楽山_2.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Augusta_Iuno_Shorekeeper_2.0.0_98723b01.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Augusta_Iuno_Shorekeeper_2.0.0_98723b01.zip",
+          "filename": "Augusta_Iuno_Shorekeeper_楽山_2.1.1.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Augusta_Iuno_Shorekeeper_2.1.1_ada75017.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Augusta_Iuno_Shorekeeper_2.1.1_ada75017.zip",
           "name": "Augusta_Iuno_Shorekeeper",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n日月守2旋2升进阶轴\n样本：21日01月21守\n共效：日125月128守275（仅供参考 月最好135左右）\n位置：一号位日 二号位月 三号位守\n实机已跑通 复现难度视boss而定 尽量不要打总是飞天的boss 如果最后一轮时间不够 可以自己手动提前长按R2打R2伤害即可\ntips：奥古斯塔开局前需要等待4S 等待一柄剑\n建议在2K/1K分辨率下运行，关闭游戏内插帧开关 开启120帧开关 确保游戏帧数够高且稳定 可以开启N卡插帧 确保网络环境良好稳定\n",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n日月守 25s 2旋2升 轮切轴（按猫眼石「日月守25s标准轴翻新」）\n编队位置随意，代码按角色切人；从奥古斯塔开打（启动轴第一下是日的 R）\n配置参考：尤诺首位声骸海之女；共效 日125 月128 守275\n要求：16:9 画面、默认键位；2560x1440 和 1920x1080 都能跑\n启动轴：日 R → 守 3A到圈圈(1.38s)·E → 月 → 日 → 守 A2A3(A3 起手再重击) → 月 → 守 A1A2A3 到圈圈·重击·Q·R(演出里一直点A)·A出手就切 → 变奏月\n循环：守 3A·E·A一下·重击·Q·R(演出里一直点A)·A出手就切 → 月 Q·R·跳闪换弓·弓A×3·E·闪·A·E·重击 → 日 撤Z切(鸣铁出伤就松, 后撤扣条那 0.55s 不读)·z升拳(旋切里预输入按住, 前台走 SendInput; 满了松手就接 E)·E2E3E4E1·后撤旋切·鸣铁·R1·R2·烈阳×9·点到不朽者之肃出手·鸣铁打满·(按住期间见过处决提示就点F处决)·升拳同时切守(鸣铁只按一次, 没打满就直接切)\n充能保底：尤诺 R 不亮先补告终 E，还不亮就跳上去换弓边打边等（弓形态不按 E），R 亮了在空中放，演完还是弓就不再跳、不再打弓A，直接 E，E2 之后按住攻击键让她自己普攻到出强化重击；日 R1 时能量不够（R 框不亮，或带 2 层威慑时外圈是橙色）先普攻攒到能放誓锋不殒，之后每圈升拳后处决、补 Q 再变奏守\n开关一次自动战斗 = 从启动轴重跑\nv2.1.1：队伍 HUD 隐藏时暂停采样协奏，恢复后重新确认满环，避免大招演出期间交棒。\n",
           "author": "楽山",
-          "version": "2.0.0",
+          "version": "2.1.1",
           "team": "Augusta, Iuno, Shorekeeper",
           "members": [
             "Augusta",
             "Iuno",
             "Shorekeeper"
           ],
-          "size": 54410,
-          "sizeFormatted": "53.13 KB",
-          "timestamp": 1792372592,
-          "modifiedAt": "2026-10-19T01:16:32.000Z",
+          "size": 72132,
+          "sizeFormatted": "70.44 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Augusta_Iuno_Shorekeeper_2.0.0_98723b01.zip",
-          "downloadCount": 21
+          "assetName": "Augusta_Iuno_Shorekeeper_2.1.1_ada75017.zip",
+          "downloadCount": 37,
+          "downloadCountOffset": 35
         }
       ]
     },
@@ -426,7 +457,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Brant_Changli_Lupa_1.0.0_f2f19c0e.zip",
-          "downloadCount": 15
+          "downloadCount": 27
         }
       ]
     },
@@ -464,7 +495,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Buling_Hsin_Rover_1.0.1_3bca2f1e.zip",
-          "downloadCount": 22
+          "downloadCount": 31
         },
         {
           "filename": "心卜雷_亦_1.0.0.zip",
@@ -489,7 +520,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Buling_Hsin_Rover_1.0.0_3e5ef684.zip",
-          "downloadCount": 29
+          "downloadCount": 35
         }
       ]
     },
@@ -529,7 +560,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Hsin_Suisui_1.2.0_2aba3ab4.zip",
-          "downloadCount": 18
+          "downloadCount": 27
         }
       ]
     },
@@ -569,7 +600,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Lucy_Rebecca_1.0.0_bbd4261f.zip",
-          "downloadCount": 19
+          "downloadCount": 25
         }
       ]
     },
@@ -609,7 +640,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Phrolova_Verina_1.2.0_f7e888e6.zip",
-          "downloadCount": 14
+          "downloadCount": 20
         }
       ]
     },
@@ -649,7 +680,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Camellya_Sanhua_Verina_1.0.0_d7549e91.zip",
-          "downloadCount": 21
+          "downloadCount": 34
         }
       ]
     },
@@ -689,7 +720,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Buling_Phrolova_1.1.0_995b028a.zip",
-          "downloadCount": 18
+          "downloadCount": 26
         }
       ]
     },
@@ -729,7 +760,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Galbrena_Phrolova_1.1.0_893b15e1.zip",
-          "downloadCount": 17
+          "downloadCount": 23
         }
       ]
     },
@@ -769,7 +800,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cantarella_Jinhsi_Phrolova_1.1.0_7e3cc9ca.zip",
-          "downloadCount": 18
+          "downloadCount": 26
         }
       ]
     },
@@ -781,7 +812,7 @@
         "Mornye",
         "Phrolova"
       ],
-      "totalCodes": 1,
+      "totalCodes": 2,
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Cantarella_Mornye_Phrolova.json",
       "codes": [
         {
@@ -809,7 +840,32 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Mornye_Phrolova_1.1.1_0fbac0b0.zip",
-          "downloadCount": 24
+          "downloadCount": 33
+        },
+        {
+          "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
+          "name": "Cantarella_Mornye_Phrolova",
+          "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n弗坎莫海墟上半轮切轴。由莫宁在场起手（推荐编队一号位莫宁），开启使用共鸣解放。启动按莫宁 A → 弗洛洛 A/闪/强化 A → 坎特蕾拉 E/Q → 弗洛洛攒音符、Q、强化重击、R；首次变奏且前两格识别到双音符时，在启动 Z 前额外打一套强化普攻。后续按弗→莫→坎循环；莫宁 R 不亮时可普攻补能，坎先强化 E 时等动作结束再补 R，循环坎满协奏才切弗，不自动按 F。实机分数是样本，不是保底；不同配装、怪物与 HUD 识别会影响表现。\n\n【可调参数】集中在 Phrolova.py 第 16 行起。除帧数换算外均为秒；CAP 是最长等待，不是固定停顿。建议每次只改一项、保存并重载队伍代码。\n\n莫宁开场与补能\n- UPPER_OPEN_A_DERIVE = 0.40：起手单次 A 后给动作留出的窗口，再切弗。\n- UPPER_FIRST_HUD_CAP = 1.0：首发 A 前等待队伍 HUD 的上限。\n- MOR_R_FILL_CAP = 6.0：该开 R 而没亮时普攻补能的上限；超时按原流程 Q 切坎。\n\n弗洛洛开场 A→闪→A→坎\n- UPPER_PHRO_INTRO_TO_A = 1.30：变奏登场至开始点 A。\n- UPPER_PHRO_A_BEFORE_DODGE_INTERVAL = 0.06：闪前连点 A 的间隔。\n- UPPER_PHRO_A_BEFORE_DODGE_CAP = 4.00：闪前等待强化提示的上限。\n- UPPER_PHRO_A_TO_DODGE = 0.10：强化提示确认后停点到闪避的间隔。\n- UPPER_PHRO_DODGE_TO_A = 0.00：闪避发键到恢复点 A 的间隔。\n- UPPER_PHRO_DODGE_DARK_GUARD = 0.35：闪后最早允许把粉环熄灭认成强化 A 出手的时间。\n- UPPER_PHRO_A_AFTER_DODGE_INTERVAL = 0.06：闪后连点 A 的间隔。\n- UPPER_PHRO_A_AFTER_DODGE_CAP = 3.00：闪后等待强化 A 出手的上限。\n- UPPER_PHRO_ENHANCED_A_TO_CAN = 0.00：确认强化 A 出手到发切坎键的间隔。\n\n坎特蕾拉 E、Q、R 与协奏\n- UPPER_CAN_INTRO_TO_E = 0.60：变奏登场到开始准备 E；启动、循环共用，实际首键还含 HUD 预读。\n- UPPER_CAN_START_E_TO_Q = 0.2：仅启动轮，首发 E 键至首发 Q 键的目标间隔；E 重发不重置，确认较晚则 Q 顺延。\n- UPPER_CAN_E_EARLY_CAP = 1.50：提早尝试 E 后，确认技能出手的上限。\n- UPPER_CAN_EE_TO_R_CHECK = 0.40：强化 E 粉环确认到检查 R 的间隔；R 不可用就先打强化 E。\n- UPPER_CAN_EE_FINISH_BEFORE_R = 74 / 60：先打强化 E 时，确认出手后按至少 74 帧（约 1.23 秒）等待动作结束，再尝试补 R；低于该值不生效。\n- UPPER_CAN_LATE_R_READY_CAP = 0.60：强化 E 动作结束后，等待补 R 就绪的上限。\n- CAN_RING_AFTER_R_CAP = 0.4：先放 R 时，HUD 恢复后复查强化 E 粉环的上限。\n- UPPER_CAN_FINAL_CON_CAP = 1.00：原补协奏流程之后，切回弗前复核满协奏的上限。\n",
+          "author": "笑嘻Biss",
+          "version": "1.0.0",
+          "team": "Cantarella, Mornye, Phrolova",
+          "members": [
+            "Cantarella",
+            "Mornye",
+            "Phrolova"
+          ],
+          "size": 101836,
+          "sizeFormatted": "99.45 KB",
+          "timestamp": 1796221413,
+          "modifiedAt": "2026-12-02T14:23:33.000Z",
+          "scenes": [
+            "海墟上半"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
+          "downloadCount": 9
         }
       ]
     },
@@ -849,7 +905,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Carlotta_Buling_Zhezhi_1.0.0_82251389.zip",
-          "downloadCount": 20
+          "downloadCount": 32
         }
       ]
     },
@@ -889,7 +945,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_f1486599.zip",
-          "downloadCount": 22
+          "downloadCount": 29
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_宇哥哥_1.0.0.zip",
@@ -916,7 +972,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_0a369ace.zip",
-          "downloadCount": 20
+          "downloadCount": 29
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_楽山_1.0.0.zip",
@@ -943,7 +999,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_76919e88.zip",
-          "downloadCount": 28
+          "downloadCount": 41
         }
       ]
     },
@@ -983,7 +1039,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Ciaccona_Rover_1.0.0_8e6f3811.zip",
-          "downloadCount": 16
+          "downloadCount": 24
         }
       ]
     },
@@ -1023,7 +1079,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Ciaccona_Youhu_1.0.0_37e4fd14.zip",
-          "downloadCount": 22
+          "downloadCount": 30
         }
       ]
     },
@@ -1039,31 +1095,32 @@
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Changli_Jinhsi_Verina.json",
       "codes": [
         {
-          "filename": "Changli_Jinhsi_Verina_楽山_1.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Jinhsi_Verina_1.0.0_41739249.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Jinhsi_Verina_1.0.0_41739249.zip",
+          "filename": "Changli_Jinhsi_Verina_楽山_2.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Jinhsi_Verina_2.0.0_9d443950.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Jinhsi_Verina_2.0.0_9d443950.zip",
           "name": "Changli_Jinhsi_Verina",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n龙凤维轮椅轴\n样本：01今汐01长离60维（精5奇幻 仅供参考）\n共效：今汐120 长离120 维里奈 260\n位置：一号位长离 二号位今汐 三号位维里奈\n实机已跑通，增加了部分保底 流程并不十分稳定 有链度可以勉强混个5000 或者打打宝箱\n",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n龙凤维·今汐长离维里奈（视频：Sy1is「龙凤维轻松5000，附合轴的启动与循环宏」）\n持宏：长离。启动宏(22.3s) → 手动A：长离平A满4层离火→重击→大招→重击→变奏今汐 → 手动B：今汐一直打到一喷（中途协奏满了切长离打个E、能量够就开大）→变奏长离 → 循环宏(19.6s)，之后一直转\n两条宏照视频里的宏面板逐条回放，保底都挂在格子里（切人确认、强化E1连发、维E按到进CD、大招/龙喷盯HUD补按），关掉总开关 SAFETY 就是纯照宏打\n处决：今汐凌霄AA打完、今汐大招演完这两处自动按F（F_BREAK），其余时候不按——处决动画会藏HUD，会骗过龙喷/大招的判据\nv2.0.0：新增队伍 HUD 丢失看门狗与切人确认。大招、龙喷及强化 E 按各自的识别反馈补救。\n",
           "author": "楽山",
-          "version": "1.0.0",
+          "version": "2.0.0",
           "team": "Changli, Jinhsi, Verina",
           "members": [
             "Changli",
             "Jinhsi",
             "Verina"
           ],
-          "size": 36541,
-          "sizeFormatted": "35.68 KB",
-          "timestamp": 1789731847,
-          "modifiedAt": "2026-09-18T11:44:07.000Z",
+          "size": 47990,
+          "sizeFormatted": "46.87 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Changli_Jinhsi_Verina_1.0.0_41739249.zip",
-          "downloadCount": 19
+          "assetName": "Changli_Jinhsi_Verina_2.0.0_9d443950.zip",
+          "downloadCount": 30,
+          "downloadCountOffset": 29
         }
       ]
     },
@@ -1101,7 +1158,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chisa_Hiyuki_Lucilla_1.0.0_61f7bf55.zip",
-          "downloadCount": 23
+          "downloadCount": 32
         }
       ]
     },
@@ -1141,34 +1198,35 @@
           ],
           "difficulty": "椰果",
           "assetName": "Chisa_Suisui_Yangyang_Xuanling_1.0.0_13b38d1f.zip",
-          "downloadCount": 15
+          "downloadCount": 23
         },
         {
-          "filename": "Chisa_Suisui_Yangyang__Xuanling_楽山_2.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_2.0.0_48f58585.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_2.0.0_48f58585.zip",
-          "name": "Chisa_Suisui_Yangyang:_Xuanling",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n秧千穗2羽1苍4R轴\n样本：01秧秧01千咲00穗穗（精5奇幻）\n共效：秧秧145 千咲139 穗穗270 实际效率不需要这么高，达到标准练度即可\n位置：一号位穗穗 二号位千咲 三号位秧秧\n实机已跑通，演示视频可以查看B站，与作者ID同名\n建议游戏环境在不开启游戏内插帧（可以开N卡插帧）的情况下，稳定在60帧及以上，且网络环境稳定。\n",
+          "filename": "Chisa_Suisui_Yangyang_Xuanling_楽山_4.1.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
+          "name": "Chisa_Suisui_Yangyang_Xuanling",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n秧千穗·2羽1苍（Sy1is 2026-09-26 宏面板 6 张 + 按这套宏跑的实录）\n持宏：秧秧·玄翎。启动宏(40.2s，穗穗3A起手) → 循环宏(38.5s) → 一直转；2羽1苍写在两条宏的末尾：变奏切秧秧→E→长按(1苍)→Q→R→E→长按(1羽)→点一下→长按(第2羽)→处决\n烟岚：穗穗延奏后约 6 秒(游戏时间)飞仙翾舞1，那一刻千咲要在场，之后千咲满协奏变奏切秧秧，秧秧才吃得到烟岚；日志每轮打印窗口用时和翾舞1时在场的是不是千咲\n保底（总开关 SAFETY，关掉就是纯照宏打）：切人确认补按、大招盯 HUD 补按、穗穗三段回路闸、千咲大招后快按强化E + 回场看 E 图案补按 + 等协奏时补强化E、秧秧流响闸、秧秧按 E 后看图案核对剑式、变奏后流响没空就放弃这一轮的苍保住两个羽、处决只按 F\n队伍槽位：1 穗穗 / 2 千咲 / 3 秧秧·玄翎（宏里的数字键按角色翻译回槽位，自己队伍顺序不一样也能跑）；图标判据在 16:9 下标定（2560x1440 实机、1080p 录屏）\nv4.1.0：采用 2羽1苍 启动与循环宏，增加烟岚窗口、流响及剑式核对，并在队伍 HUD 持续丢失时退出宏。\n",
           "author": "楽山",
-          "version": "2.0.0",
+          "version": "4.1.0",
           "team": "Chisa, Suisui, Yangyang: Xuanling",
           "members": [
             "Chisa",
             "Suisui",
             "Yangyang: Xuanling"
           ],
-          "size": 76723,
-          "sizeFormatted": "74.92 KB",
-          "timestamp": 1790564787,
-          "modifiedAt": "2026-09-28T03:06:27.000Z",
+          "size": 87721,
+          "sizeFormatted": "85.67 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Chisa_Suisui_Yangyang_Xuanling_2.0.0_48f58585.zip",
-          "downloadCount": 23
+          "assetName": "Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
+          "downloadCount": 37,
+          "downloadCountOffset": 36
         }
       ]
     },
@@ -1206,7 +1264,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chixia_Hiyuki_Youhu_1.0.0_17ae86bc.zip",
-          "downloadCount": 14
+          "downloadCount": 21
         }
       ]
     },
@@ -1244,7 +1302,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chixia_Phrolova_Verina_1.0.1_67882e31.zip",
-          "downloadCount": 16
+          "downloadCount": 22
         }
       ]
     },
@@ -1284,7 +1342,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_c1ce0708.zip",
-          "downloadCount": 28
+          "downloadCount": 37
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -1311,7 +1369,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.0_c5844abc.zip",
-          "downloadCount": 14
+          "downloadCount": 21
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -1338,7 +1396,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_ed0ec4de.zip",
-          "downloadCount": 20
+          "downloadCount": 27
         }
       ]
     },
@@ -1354,31 +1412,32 @@
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Galbrena_Lupa_Mornye.json",
       "codes": [
         {
-          "filename": "Galbrena_Lupa_Mornye_楽山_1.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
+          "filename": "Galbrena_Lupa_Mornye_楽山_1.1.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
           "name": "Galbrena_Lupa_Mornye",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n嘉露莫轮椅轴\n样本：01嘉贝01露帕11莫宁\n共效：嘉贝120 露帕125 莫宁260\n位置：一号位嘉贝 二号位露帕 三号位莫宁\n实机已跑通 复现难度低 增加了诸多嘉贝与露帕的流程保底\n建议在关闭游戏内插帧开关与开启120帧 确保游戏帧率至少大于60（可以开启N卡插帧） 关闭显示器的HDR 分辨率最好为2K/1K\n",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n嘉露莫（嘉贝莉娜/露帕/莫宁）25 秒轮椅轴，持宏：嘉贝。照长风ei「嘉露宁 25s 循环轴」视频做的，实机已跑通。\n配置：嘉贝 0 链 / 露帕 0 链 / 莫宁 1 链，共鸣效率 嘉 120 / 露 125 / 莫 240 以上，声骸 蚀脊龙 / 荣耀狮像 / 炉芯机骸。切人按角色不按编队，编队顺序随意；16:9，2K / 1080p 已验，默认键位（右键闪避、F 处决）。\n启动轴：嘉贝 按住重击到第三段 -> 莫宁 地面普攻到静质量能满-按住升空-R，E-按住普攻到协奏满，Q -> 露帕(变奏) R-普攻破敌升空-Q-空中 A 到焰袭-落地 A -> 嘉贝 重击到第三段 -> 露帕 强化E -> 嘉贝(变奏) Q-A-处决-强化E-R-恶魔连段（两次出脚后闪避）-3 段重击 -> 变奏莫宁\n循环轴：莫宁(变奏) R，E-按住普攻到协奏满，Q -> 后面同启动轴\n保底：\n· 莫宁静质量能 / 相对动能 / 观测模式都读屏判；按住出炮被怪打断就松开重按一次\n· 露帕破敌看狼焰条清空；两个狼魂看 E 图标，被打断没出锐爪就长按重击补狼魂；变奏进场 R 能量不够就点普攻攒满再放\n· 嘉贝变奏入场等入场动作过完再出手；强化E 图标不亮不按（防按成普通E），按完外圈没灭再补；处决只认怪身上的 F 提示，boss 能处决时等入场镜头转回来再按\n· R / E / Q 被怪打断没放出去、图标还亮着就等 HUD 回来补按\n· 协奏环 0.99 哨兵但面积已满的当满；交棒前协奏不满先补\n· 开关一次自动战斗就从启动轴重来\nv1.1.0：HUD 隐藏时跳过协奏读数。WWisnotOK 使用框架协奏弧度与满环判定，旧版 OKWW 可沿用已标定面积判据。\n",
           "author": "楽山",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "team": "Galbrena, Lupa, Mornye",
           "members": [
             "Galbrena",
             "Lupa",
             "Mornye"
           ],
-          "size": 33877,
-          "sizeFormatted": "33.08 KB",
-          "timestamp": 1792197782,
-          "modifiedAt": "2026-10-17T00:43:02.000Z",
+          "size": 52347,
+          "sizeFormatted": "51.12 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
-          "downloadCount": 14
+          "assetName": "Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
+          "downloadCount": 22,
+          "downloadCountOffset": 21
         }
       ]
     },
@@ -1418,7 +1477,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Galbrena_Qiuyuan_Shorekeeper_1.0.0_0868cd65.zip",
-          "downloadCount": 14
+          "downloadCount": 21
         }
       ]
     },
@@ -1430,7 +1489,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 6,
+      "totalCodes": 7,
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -1458,7 +1517,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_fa0b513b.zip",
-          "downloadCount": 24
+          "downloadCount": 35
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
@@ -1485,7 +1544,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.1_db9e4ea4.zip",
-          "downloadCount": 19
+          "downloadCount": 29
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -1512,7 +1571,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.1.1_bd9ac058.zip",
-          "downloadCount": 21
+          "downloadCount": 33
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -1539,7 +1598,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_53e3efa7.zip",
-          "downloadCount": 12
+          "downloadCount": 19
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
@@ -1566,36 +1625,60 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_ca731642.zip",
-          "downloadCount": 11
+          "downloadCount": 18
         },
         {
-          "filename": "绯洛穗 0链绯雪 长按封顶优化_笑嘻Biss_1.0.4.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
-          "name": "绯洛穗 0链绯雪 长按封顶优化",
-          "description": "【场景】矩阵、海墟上半、海墟下半、深塔\n【难度】低容错\n\n【说明】\n1. 基于 1.0.3 继续修「R1 前重击后多打普攻」：回退 v2/v3 的检测改动（判断前抓帧、盯回路图标、pre_lib_heavy_done），改成减少单次长按时间。\n2. 做法：hold_attack_until_lib 单次按住封顶 HEAVY_HOLD_MAX=2.8 秒 → 松手 → 只轮询 R、不按任何键（wait_lib_quiet，上限 2.5 秒）→ 等不到 R 再按下一轮。\n3. 松手落在重击起手后、重击结束前约 1.8 秒，重击后摇结束时手上没有攻击输入，不会接普攻；R 亮起再按 R1。\n4. 参数敏感：重击后仍多 A 就把 HEAVY_HOLD_MAX 调到 2.6/2.4；R1 变慢或重击打不出就调到 3.0 以上。空手入场（无心念）会多按 1–2 轮，属预期。\n5. 保留 0 链 4 刀路线（启动轴 + 循环轴）；Lucilla.py / Suisui.py 未改。\n",
+          "filename": "0链绯洛穗三居合轮切轴_笑嘻Biss_1.0.6.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
+          "name": "0链绯洛穗三居合轮切轴",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】高容错\n\n【说明】\n0链绯洛穗三居合轮切轴，保留原矩阵开场和绯雪 R2 放法。推荐站位：一号位穗穗、二号位洛瑟菈、三号位绯雪；绯雪共鸣效率 120% 以上为历史实测参考，不是最低要求。\n1.0.6 新增三项保底：穗穗循环确认 R 放完且实测满协奏后才切洛瑟菈；绯雪二段 E 后仍在空中且 E 可用时补一次；绯雪落地且满寒意后先 A，松键 0.10 秒再闪避，最多试两次，确认架势或出刀才继续三居合。\n寒意未满超过 5 秒仍按原规则切人，不盲打。面对乱跑或频繁打断的敌人仍可能断轴。\n",
           "author": "笑嘻Biss",
-          "version": "1.0.4",
+          "version": "1.0.6",
           "team": "Hiyuki, Lucilla, Suisui",
           "members": [
             "Hiyuki",
             "Lucilla",
             "Suisui"
           ],
-          "size": 38885,
-          "sizeFormatted": "37.97 KB",
-          "timestamp": 1795435478,
-          "modifiedAt": "2026-11-23T12:04:38.000Z",
+          "size": 50697,
+          "sizeFormatted": "49.51 KB",
+          "timestamp": 1796221717,
+          "modifiedAt": "2026-12-02T14:28:37.000Z",
           "scenes": [
             "矩阵",
-            "海墟上半",
-            "海墟下半",
-            "深塔"
+            "深塔",
+            "海墟下半"
           ],
-          "difficulty": "低容错",
-          "assetName": "Hiyuki_Lucilla_Suisui_1.0.4_54a8ff61.zip",
-          "downloadCount": 31,
-          "downloadCountOffset": 13
+          "difficulty": "高容错",
+          "assetName": "Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
+          "downloadCount": 67,
+          "downloadCountOffset": 32
+        },
+        {
+          "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "name": "绯洛穗_0链海墟上半轮切轴",
+          "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n绯洛穗海墟上半轮切轴：穗穗起手，快切后由绯雪接爆发。启动间隔可在绯雪主控代码开头调整。\n为应对海墟换波和受击，加入绯雪满寒意判定、空中二段 E 受打断时的限次重试、R2 前锁敌，以及穗穗开完大且满协奏才切洛瑟菈。遇到石头人等高干扰敌人，仍有较大概率断轴；建议重开或在干扰较少的关卡使用。\n",
+          "author": "笑嘻Biss",
+          "version": "1.0.5",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 52415,
+          "sizeFormatted": "51.19 KB",
+          "timestamp": 1796221665,
+          "modifiedAt": "2026-12-02T14:27:45.000Z",
+          "scenes": [
+            "海墟上半"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "downloadCount": 10
         }
       ]
     },
@@ -1635,7 +1718,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Verina_1.0.0_c800584f.zip",
-          "downloadCount": 19
+          "downloadCount": 28
         }
       ]
     },
@@ -1675,7 +1758,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lynae_Suisui_1.0.2_80a4e9be.zip",
-          "downloadCount": 13
+          "downloadCount": 20
         }
       ]
     },
@@ -1715,7 +1798,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Jinhsi_Shorekeeper_1.1.0_f0943b81.zip",
-          "downloadCount": 14
+          "downloadCount": 23
         }
       ]
     },
@@ -1755,7 +1838,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Rover_Suisui_1.1.0_86824ea6.zip",
-          "downloadCount": 15
+          "downloadCount": 22
         }
       ]
     },
@@ -1795,7 +1878,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.0_3a2b3ce7.zip",
-          "downloadCount": 17
+          "downloadCount": 25
         },
         {
           "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.0.zip",
@@ -1822,7 +1905,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Shorekeeper_Suoming_2.0.0_f99a3dd6.zip",
-          "downloadCount": 24
+          "downloadCount": 34
         },
         {
           "filename": "心鎖守_奉眠_1.0.0.zip",
@@ -1851,7 +1934,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.0_a6b83a56.zip",
-          "downloadCount": 41
+          "downloadCount": 53
         },
         {
           "filename": "心锁守轮椅轴日常.zip",
@@ -1880,7 +1963,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.1_a9a7ce23.zip",
-          "downloadCount": 18
+          "downloadCount": 24
         }
       ]
     },
@@ -1920,7 +2003,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Iuno_JingRan_Shorekeeper_1.0.0_728814ad.zip",
-          "downloadCount": 14
+          "downloadCount": 21
         }
       ]
     },
@@ -1960,7 +2043,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Iuno_Lynae_Verina_1.0.0_312bba60.zip",
-          "downloadCount": 15
+          "downloadCount": 20
         }
       ]
     },
@@ -2000,7 +2083,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Jiyan_Mortefi_Verina_1.0.0_b3d227b7.zip",
-          "downloadCount": 16
+          "downloadCount": 22
         }
       ]
     },
@@ -2040,7 +2123,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Mornye_Rebecca_1.0.0_3404b852.zip",
-          "downloadCount": 20
+          "downloadCount": 29
         }
       ]
     },
@@ -2080,7 +2163,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Rebecca_Shorekeeper_1.0.0_3a6840d8.zip",
-          "downloadCount": 19
+          "downloadCount": 29
         }
       ]
     },
@@ -2120,7 +2203,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Rebecca_Verina_1.0.0_ac961820.zip",
-          "downloadCount": 18
+          "downloadCount": 27
         }
       ]
     },
@@ -2160,7 +2243,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Mortefi_Suisui_Yangyang_Xuanling_1.0.0_58a28729.zip",
-          "downloadCount": 17
+          "downloadCount": 24
         }
       ]
     },
@@ -2200,7 +2283,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Phoebe_Rover_Zani_1.0.0_8314f152.zip",
-          "downloadCount": 17
+          "downloadCount": 24
         },
         {
           "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
@@ -2227,7 +2310,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Phoebe_Rover_Zani_-_4_3_1.1.1_01f53e02.zip",
-          "downloadCount": 19
+          "downloadCount": 29
         }
       ]
     },
@@ -2267,7 +2350,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Phoebe_Verina_Zani_1.0.2_55a26577.zip",
-          "downloadCount": 26
+          "downloadCount": 34
         }
       ]
     },
@@ -2283,31 +2366,32 @@
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Qiuyuan_Shorekeeper_Sigrika.json",
       "codes": [
         {
-          "filename": "Qiuyuan_Shorekeeper_Sigrika_楽山_1.1.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Qiuyuan_Shorekeeper_Sigrika_1.1.0_20f0eded.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Qiuyuan_Shorekeeper_Sigrika_1.1.0_20f0eded.zip",
+          "filename": "Qiuyuan_Shorekeeper_Sigrika_楽山_1.1.1.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Qiuyuan_Shorekeeper_Sigrika_1.1.1_98812152.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Qiuyuan_Shorekeeper_Sigrika_1.1.1_98812152.zip",
           "name": "Qiuyuan_Shorekeeper_Sigrika",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n西仇守轮切轴\n一号位西格莉卡 二号位仇远 三号位守岸人\n样本01西格莉卡01仇远01守岸人\n西格莉卡150共效（理论上135即可）仇远130共效守岸人260共效\n测试已成功跑通，加装了保底机制，但由于角色机制问题，容易被肘击打断，在部分攻击欲望强的BOSS实战中容易爆轴，对空能力差，一旦BOSS起飞容易空A，请选择合适的BOSS使用。\n2026/09/21 优化了三个角色的流程\n",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n西仇守轮切轴\n一号位西格莉卡 二号位仇远 三号位守岸人\n样本01西格莉卡01仇远01守岸人\n西格莉卡150共效（理论上135即可）仇远130共效守岸人260共效\n测试已成功跑通，加装了保底机制，但由于角色机制问题，容易被肘击打断，在部分攻击欲望强的BOSS实战中容易爆轴，对空能力差，一旦BOSS起飞容易空A，请选择合适的BOSS使用。\n2026/09/21 优化了三个角色的流程\nv1.1.1：强化 E 就绪仅使用 e_forte 模板，强化重击就绪仅使用 mouse_forte 模板。颜色保留作诊断，避免冷却蒙版及暗金底纹误触发。\n",
           "author": "楽山",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "team": "Qiuyuan, Shorekeeper, Sigrika",
           "members": [
             "Qiuyuan",
             "Shorekeeper",
             "Sigrika"
           ],
-          "size": 59716,
-          "sizeFormatted": "58.32 KB",
-          "timestamp": 1789953231,
-          "modifiedAt": "2026-09-21T01:13:51.000Z",
+          "size": 57222,
+          "sizeFormatted": "55.88 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
           "scenes": [
             "矩阵",
             "深塔",
             "海墟下半"
           ],
           "difficulty": "椰果",
-          "assetName": "Qiuyuan_Shorekeeper_Sigrika_1.1.0_20f0eded.zip",
-          "downloadCount": 16
+          "assetName": "Qiuyuan_Shorekeeper_Sigrika_1.1.1_98812152.zip",
+          "downloadCount": 30,
+          "downloadCountOffset": 28
         }
       ]
     },
@@ -2349,7 +2433,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Qiuyuan_Verina_Sigrika_1.0.0_4fea180c.zip",
-          "downloadCount": 14
+          "downloadCount": 23
         }
       ]
     },
@@ -2387,7 +2471,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Sanhua_Suoming_Verina_1.0.0_077ef758.zip",
-          "downloadCount": 23
+          "downloadCount": 31
         }
       ]
     },
@@ -2429,7 +2513,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hsin_Suoming_Verina_1.0.0_d90ab6ef.zip",
-          "downloadCount": 49
+          "downloadCount": 58
         },
         {
           "filename": "心锁维矩阵2分4R_Spark_1.0.0.zip",
@@ -2456,7 +2540,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Suoming_Verina_1.0.0_e086f05c.zip",
-          "downloadCount": 13
+          "downloadCount": 18
         }
       ]
     },
@@ -2498,7 +2582,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Suisui_Verina_1.0.1_a48bcc41.zip",
-          "downloadCount": 31
+          "downloadCount": 42
         }
       ]
     },
@@ -2537,7 +2621,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Lily_Suoming_1.0.3_10b673c8.zip",
-          "downloadCount": 52,
+          "downloadCount": 72,
           "downloadCountOffset": 29
         }
       ]
@@ -2577,7 +2661,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Carlotta_Shorekeeper_Zhezhi_1.0.1_8254047d.zip",
-          "downloadCount": 15,
+          "downloadCount": 26,
           "downloadCountOffset": 1
         }
       ]
@@ -2617,7 +2701,85 @@
           ],
           "difficulty": "低容错",
           "assetName": "Galbrena_Lupa_Shorekeeper_1.0.0_3e4e5a2d.zip",
-          "downloadCount": 0
+          "downloadCount": 7
+        }
+      ]
+    },
+    {
+      "team": "Hiyuki, Shorekeeper, Verina",
+      "slug": "Hiyuki_Shorekeeper_Verina",
+      "members": [
+        "Hiyuki",
+        "Shorekeeper",
+        "Verina"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Hiyuki_Shorekeeper_Verina.json",
+      "codes": [
+        {
+          "filename": "緋維守_奉眠_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
+          "name": "緋維守",
+          "description": "【场景】刷4c\n【难度】高容错\n\n【说明】\n鳴潮 工具｜緋雪／維里奈／X（X 為任一角色）\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【刷4C】【大世界刷怪】\n兩人實際輸出（緋雪＋維里奈），第三格放其他奶的被動免死一次 自己複製貼上代碼給你挑的角色\n\n【適配說明】\n▸ 隊伍排序不限，切人依角色名辨識\n▸ 第三格 X：任一角色都可以，全部使用同一份掛件代碼，不用改\n　程式不會主動切到 X；如果 X 被切上場，一下都不打，立刻切回緋雪（隊伍裡沒有緋雪就切維里奈）\n　放有離場被動的角色（例如免死一次）可以多一層保險\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試，4鏈以上可改代碼不切維\n▸ 面板：以下僅供參考，並非實際門檻要求\n\n【作者隊伍配置】\n▸ 緋雪（主C）\n　共鳴鏈：2 鏈\n　武器：精1專武\n　共鳴效率：119.2%\n▸ 維里奈\n　共鳴鏈：2 鏈\n　武器：精1奇幻變奏\n　共鳴效率：271%\n▸ X\n　任一角色 例如 守 莫 穗 莉\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要，緋雪首輪要放 R 變身）\n▸ 戰鬥前後切換治療：關閉（必要）\n▸ 任務：🌀 刷聲骸(自用)（用來判斷 4C 模式和新的一場）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【開場判斷】每場只做一次\n▸ 緋雪是常世身（首輪）→ 切維里奈 → 維里奈打滿協奏變奏緋雪 → R 變身\n▸ 緋雪是預求身，維里奈延奏 buff（30 秒）已過期 → 切維里奈補 buff\n▸ 其他情況 → 緋雪直接打\n▸ 場中不切人，buff 斷了留到下一場開場再補\n\n▸ 維里奈\n　普攻 3 下 → E → Q → 協奏滿就切\n　沒滿：重擊（每 8 秒最多一次）→ 循環（E → 普攻 5 段 → 跳躍空中普攻 3 下）直到協奏滿 → 延奏交給緋雪\n　不放 R\n▸ 緋雪（首輪，剛放完 R 變身）\n　A3 → 處決／閃避 → E 點按 → E 長按落地 → 閃避進架勢 → 連點居合到架勢結束\n▸ 緋雪（之後每一圈）\n　已經在架勢裡：直接連點居合\n　不在架勢裡：讀畫面攢寒意（E 沒冷卻就點 E，一圈最多 3 次，其餘時間普攻）\n　→ 進架勢提示亮了再多攢 1.5 秒 → 閃避進架勢 → 連點居合到架勢結束\n　每圈最多 8 秒\n\n💡 預求身常駐，重開、切人都不會掉，所以一輪刷取只有首輪需要放 R 變身，之後永不放 R2\n💡 居合、普攻每一下都會讀 Boss 血條，血條一消失立刻停手不空揮，避免聲骸掉在遠處\n💡 處決（F）只用在緋雪首輪 A3 之後，框架切人時自動按 F 已關閉\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場讀不到緋雪形態：最多等 2 秒；還是讀不到就沿用上次讀到的形態，從沒讀到過就當常世身（最多只多切一次維里奈）\n▸ 緋雪常世身但已經帶維里奈變奏上場：不再切維里奈，直接 R 變身\n▸ 維里奈交回來之後，緋雪不再做開場判斷（就算維里奈在場時換了下一場也一樣），避免來回切\n▸ 切維里奈失敗：緋雪照打\n▸ 閃避沒進架勢：重新等提示亮，一圈最多閃 2 次\n▸ 人在空中：按住攻擊下落，0.9 秒還在空中補點 E，最多 2 秒\n▸ 維里奈協奏讀數卡在 99%：連續 2 次讀到就當作滿了\n▸ 維里奈 6 秒沒切到緋雪：改由框架切人\n▸ 維里奈協奏沒滿就離場：不記 buff，下一場開場會再切維里奈補\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 鎖定丟失\n　有血條但沒鎖定：目前只記錄不按中鍵；4 秒鎖不到也只記錄，不收手\n　維里奈站場期間不重鎖，也不讓框架重鎖\n▸ Boss 死亡收手\n　Boss 血條連續 2 次讀不到（約 0.25 秒），緋雪就收手並通知框架戰鬥結束，省掉框架固定 3 秒的重鎖等待\n　血條消失後 3 秒內，HUD 又連續不見 0.4 秒，視為 Boss 死亡演出，同樣收手\n　交回框架前會先確認 Boss 還在，最多等 1.5 秒\n▸ 維里奈站場時眼前沒敵人\n　HUD 在、但血條和鎖定連續 3 次都讀不到，就不切人，直接交回框架\n▸ 新的一場判定\n　以刷聲骸(自用)的「重新挑戰」完成時刻判定；讀不到這個時刻才改看「距上次動作超過 8 秒」\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 作者實測每小時約 118 隻\n▸ 不是用刷聲骸(自用)跑時，會自動改成通用模式：沒血條交給框架判斷，不主動收手；維里奈 buff 過期、緋雪已站場 10 秒以上且眼前有敵人就切維里奈，變成兩人輪轉\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n▸ 1.0.0\n　首次發布\n━━━━━━━━━━━━━━━━━━\n",
+          "author": "奉眠",
+          "version": "1.0.0",
+          "team": "Hiyuki, Shorekeeper, Verina",
+          "members": [
+            "Hiyuki",
+            "Shorekeeper",
+            "Verina"
+          ],
+          "size": 42521,
+          "sizeFormatted": "41.52 KB",
+          "timestamp": 1796351436,
+          "modifiedAt": "2026-12-04T02:30:36.000Z",
+          "scenes": [
+            "刷4c"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
+          "downloadCount": 15
+        }
+      ]
+    },
+    {
+      "team": "Changli, Hiyuki, Jinhsi",
+      "slug": "Changli_Hiyuki_Jinhsi",
+      "members": [
+        "Changli",
+        "Hiyuki",
+        "Jinhsi"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Changli_Hiyuki_Jinhsi.json",
+      "codes": [
+        {
+          "filename": "Changli_Hiyuki_Jinhsi_楽山_1.3.2.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Hiyuki_Jinhsi_1.3.2_82a34cb8.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Changli_Hiyuki_Jinhsi_1.3.2_82a34cb8.zip",
+          "name": "Changli_Hiyuki_Jinhsi",
+          "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n龙凤雪·今汐长离绯雪（视频：ImmortalRover「龙凤雪慢放招式配文字轴」+ 正常速度版「三个主c开始合轴」及其完整文字轴）\n持宏：长离。开局（或按 F 重开）先跑启动 40 格，之后按文字轴打 循环1 → 循环2 → 循环3（每段以绯雪归刃收尾，打完没脱战再从循环1 转），脱战才停\n编队建议 1今汐 2长离 3绯雪（宏按角色找人，不强制）\n处决：轴上有 F 提示才按；不想让宏按就把 Changli.py 里 USE_AUTO_F_BREAK 改成 False\nv1.3.2：内联宏引擎，适配 WWisnotOK 的协奏、队伍 HUD 与长按输入。\n",
+          "author": "楽山",
+          "version": "1.3.2",
+          "team": "Changli, Hiyuki, Jinhsi",
+          "members": [
+            "Changli",
+            "Hiyuki",
+            "Jinhsi"
+          ],
+          "size": 73667,
+          "sizeFormatted": "71.94 KB",
+          "timestamp": 1797005279,
+          "modifiedAt": "2026-12-11T16:07:59.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔",
+            "海墟下半"
+          ],
+          "difficulty": "椰果",
+          "assetName": "Changli_Hiyuki_Jinhsi_1.3.2_82a34cb8.zip",
+          "downloadCount": 1
         }
       ]
     }
