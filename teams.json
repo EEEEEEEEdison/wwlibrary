@@ -198,7 +198,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.1_be48a995.zip",
-          "downloadCount": 29
+          "downloadCount": 30
         }
       ]
     },
@@ -265,7 +265,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_1.1.0_62a784a4.zip",
-          "downloadCount": 25
+          "downloadCount": 26
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_2.0.0.zip",
@@ -292,7 +292,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_2.0.0_88147600.zip",
-          "downloadCount": 32
+          "downloadCount": 34
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
@@ -560,7 +560,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Hsin_Suisui_1.2.0_2aba3ab4.zip",
-          "downloadCount": 27
+          "downloadCount": 28
         }
       ]
     },
@@ -1026,7 +1026,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Cartethyia_Chisa_Ciaccona_2.0.0_b2e16845.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -1066,7 +1066,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Ciaccona_Rover_1.0.0_8e6f3811.zip",
-          "downloadCount": 24
+          "downloadCount": 25
         }
       ]
     },
@@ -1252,7 +1252,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
-          "downloadCount": 37,
+          "downloadCount": 38,
           "downloadCountOffset": 36
         }
       ]
@@ -1423,7 +1423,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_ed0ec4de.zip",
-          "downloadCount": 27
+          "downloadCount": 28
         }
       ]
     },
@@ -2230,7 +2230,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Rebecca_Verina_1.0.0_ac961820.zip",
-          "downloadCount": 27
+          "downloadCount": 28
         }
       ]
     },
@@ -2498,7 +2498,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Sanhua_Suoming_Verina_1.0.0_077ef758.zip",
-          "downloadCount": 31
+          "downloadCount": 32
         }
       ]
     },
@@ -2607,7 +2607,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Suisui_Verina_1.1.0_0ad482e2.zip",
-          "downloadCount": 42,
+          "downloadCount": 43,
           "downloadCountOffset": 42
         }
       ]
@@ -2647,7 +2647,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Lily_Suoming_1.0.3_10b673c8.zip",
-          "downloadCount": 72,
+          "downloadCount": 73,
           "downloadCountOffset": 29
         }
       ]
@@ -2846,7 +2846,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Buling_Hsin_Suoming_1.0.0_8c491959.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     }
