@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 55,
-  "totalCodes": 84,
+  "totalTeams": 56,
+  "totalCodes": 85,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -2985,6 +2985,45 @@
           ],
           "difficulty": "低容错",
           "assetName": "JingRan_Mortefi_Shorekeeper_1.0.0_4a5b06a3.zip",
+          "downloadCount": 0
+        }
+      ]
+    },
+    {
+      "team": "Rebecca, Suisui, Yangyang: Xuanling",
+      "slug": "Rebecca_Suisui_Yangyang_Xuanling",
+      "members": [
+        "Rebecca",
+        "Suisui",
+        "Yangyang: Xuanling"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Rebecca_Suisui_Yangyang_Xuanling.json",
+      "codes": [
+        {
+          "filename": "Rebecca_Suisui_Yangyang_Xuanling_SoukNow_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Rebecca_Suisui_Yangyang_Xuanling_1.0.0_b0d17874.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Rebecca_Suisui_Yangyang_Xuanling_1.0.0_b0d17874.zip",
+          "name": "Rebecca_Suisui_Yangyang_Xuanling",
+          "description": "【场景】矩阵、深塔\n【难度】低容错\n\n【说明】\n秧丽穗双合轴循环（穗穗一站到底 + 丽贝卡脱手重击/Q闪断R + 秧秧1苍1羽）\n场景：矩阵/深塔\n样本：01秧秧·玄翎 01丽贝卡 00穗穗\n位置：不限\n共效：秧秧·玄翎130 丽贝卡135 穗穗260\n武器：穗穗 奇幻变奏 5精\n实机已跑通（2K 实测单圈约 45~48s，全程 0 告警，穗穗山河/延奏/重明照影与烟岚/丽延奏/凶鹭全程覆盖 1苍1羽）。\n持宏：秧秧·玄翎；推荐 1 秧秧·玄翎 / 2 丽贝卡 / 3 穗穗（位置不限，开局自动切秧秧起手）。\n循环简述：穗快速协奏变奏丽 -> 丽霰弹E切秧1削流响 -> 丽蹲射+战术闪避+强化重击脱手切秧2清流响 -> 丽Q右键闪断动画+R重机枪大烟花秒切秧 -> 秧 1苍+R+1羽(含自动处决) -> 变奏穗。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；丽贝卡轻云无常凶鹭或常规声骸均可，穗穗奇幻变奏或专武均可。\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/2\n源说明为双合轴、需稳定60帧，整理时保守归为低容错，非作者实测评级。\n",
+          "author": "SoukNow",
+          "version": "1.0.0",
+          "team": "Rebecca, Suisui, Yangyang: Xuanling",
+          "members": [
+            "Rebecca",
+            "Suisui",
+            "Yangyang: Xuanling"
+          ],
+          "size": 60380,
+          "sizeFormatted": "58.96 KB",
+          "timestamp": 1797769268,
+          "modifiedAt": "2026-12-20T12:21:08.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Rebecca_Suisui_Yangyang_Xuanling_1.0.0_b0d17874.zip",
           "downloadCount": 0
         }
       ]
