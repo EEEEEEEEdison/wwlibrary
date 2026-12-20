@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 53,
-  "totalCodes": 80,
+  "totalTeams": 54,
+  "totalCodes": 81,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -41,7 +41,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Baizhi_Phrolova_Verina_1.0.0_6b7e7ac6.zip",
-          "downloadCount": 45
+          "downloadCount": 48
         },
         {
           "filename": "速刷4C_奉眠_1.0.1.zip",
@@ -66,7 +66,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Baizhi_Phrolova_Verina_1.0.1_e59edcd7.zip",
-          "downloadCount": 42
+          "downloadCount": 45
         }
       ]
     },
@@ -104,7 +104,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Aemeath_Cartethyia_Denia_1.1.1_29c37d53.zip",
-          "downloadCount": 28
+          "downloadCount": 30
         }
       ]
     },
@@ -144,7 +144,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.0_552dfd89.zip",
-          "downloadCount": 37
+          "downloadCount": 39
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.0.zip",
@@ -171,7 +171,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.0_cff9805d.zip",
-          "downloadCount": 24
+          "downloadCount": 26
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.1.zip",
@@ -198,7 +198,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Chisa_Denia_1.0.1_be48a995.zip",
-          "downloadCount": 30
+          "downloadCount": 32
         }
       ]
     },
@@ -238,7 +238,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_1.0.0_c59406a7.zip",
-          "downloadCount": 36
+          "downloadCount": 38
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_1.1.0.zip",
@@ -265,7 +265,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_1.1.0_62a784a4.zip",
-          "downloadCount": 26
+          "downloadCount": 28
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_2.0.0.zip",
@@ -292,7 +292,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_2.0.0_88147600.zip",
-          "downloadCount": 35
+          "downloadCount": 37
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
@@ -320,27 +320,27 @@
           ],
           "difficulty": "椰果",
           "assetName": "Aemeath_Lynae_Mornye_3.2.0_49c797ea.zip",
-          "downloadCount": 58,
+          "downloadCount": 61,
           "downloadCountOffset": 56
         },
         {
-          "filename": "愛琳莫_奉眠_1.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
+          "filename": "愛琳莫_奉眠_1.1.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.1.0_6c0391a4.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Lynae_Mornye_1.1.0_6c0391a4.zip",
           "name": "愛琳莫",
-          "description": "【场景】矩阵、深塔、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜愛彌斯／琳奈／莫寧\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【矩陣】【深塔】【海墟上半】【海墟下半】\n以上場景可完整跑完，海墟上半首輪表現較差\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 三人都要在隊，少任何一人就交回框架原生邏輯\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n\n【作者隊伍配置】\n▸ 愛彌斯（主C）\n　共鳴鏈：3\n　武器：專武 精1\n　共鳴效率：130%\n▸ 琳奈\n　共鳴鏈：0\n　武器：專武 精1\n　共鳴效率：125.2%\n▸ 莫寧\n　共鳴鏈：1\n　武器：專武 精1\n　共鳴效率：247.4%\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要，愛彌斯一段／二段大招都要放）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】莫寧起手\n▸ 莫寧：地面普攻×3 → 重擊升空 → 空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：R → E → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發（一段大招後多一下機兵強化重擊）→ 協奏滿變奏莫寧\n　接下方循環軸第一棒\n\n【循環軸】莫寧起手（愛彌斯爆發收尾變奏莫寧接回這裡）\n▸ 莫寧：（變奏入場在空中）空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：E → 切愛彌斯（不變奏）\n▸ 愛彌斯：人形普攻1—4 → 切琳奈\n▸ 琳奈：R → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發 → 協奏滿變奏莫寧\n\n【愛彌斯爆發】\n人形普攻2—4 → 處決 → 聲骸 → 一段大招 →（啟動軸才有：機兵強化重擊）→ 機兵強化技能\n→ 人形普攻2—4 → 人形強化技能 → 機兵強化重擊 → 二段大招 → 技能變身機兵\n→ 機兵普攻2—3 → 技能：啟明之音\n\n💡 二段大招要共鳴率 4 格＋同步率滿 200 才解鎖\n　一段大招 +1（變奏入場 15 秒內放再 +1）、機兵強化技能 +1、人形強化技能 +1\n　變奏沒吃到會少 1 格，二段大招放不出\n💡 變奏交棒都要協奏滿才切：頭像光圈連 2 幀且讀數 ≥ 90%，或讀數連 2 次滿\n💡 每次切人都會讀畫面確認上場的是誰，沒切上去等 HUD 回來重切，最多 2 次\n💡 處決留給愛彌斯爆發開頭，琳奈、莫寧不處決（切人時框架自動連按 F 已關閉）\n💡 琳奈回路條滿才開始蓄力，按住到重擊出手才放開，蓄力途中按聲骸\n💡 琳奈重擊出手後要先進加速狀態才跳，跳到回路條用完再下砸\n💡 莫寧空中重擊按住到協奏跳起（打中）就放開，立刻接 R 取消後搖\n💡 人形強化技能只在強化圖示亮時按，不會放成普通技能\n💡 二段大招先確認圖示真的亮才按，避免把剛轉好的一段大招放掉\n💡 二段大招演出中就連按技能，演出一結束直接變身機兵\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 莫寧重擊升空沒飛起來：重擊已出就不點、多等 1.5 秒；重擊沒出就 A 到回路條滿再試一次\n▸ 莫寧循環變奏入場不在空中：改走地面普攻×3 → 重擊升空\n▸ 莫寧空中重擊沒打中：照樣接 R，缺的協奏在交棒前補\n▸ 琳奈 R 在入場動畫中沒放出：重試 2 次；還是沒放出就在跳躍下砸後補放\n▸ 琳奈回路條沒滿：補放 E 再等一次，再沒滿就照常蓄力\n▸ 琳奈沒進加速狀態：不跳，直接往下走\n▸ 琳奈循環變奏入場的 E：連按到進冷卻才切（最多 1.8 秒）\n▸ 琳奈下砸後協奏沒滿：1.5 秒後放 E 補；讀數已到 85% 再多等 2 秒\n▸ 愛彌斯一段大招冷卻沒好：邊 A 邊等，最多 3 秒\n▸ 愛彌斯開頭沒處決到：人形強化技能前再試一次\n▸ 愛彌斯機兵強化技能圖示滅了但沒演出：重放一次\n▸ 愛彌斯人形強化技能圖示沒亮：邊 A 邊等最多 7 秒，沒亮就不按\n▸ 愛彌斯強化重擊 3.6 秒內沒亮：放開，不白按\n▸ 二段大招沒解鎖：最多補 2 輪（A → 強化技能 → 強化重擊）；補的重擊沒出就不按大招\n▸ 二段大招沒放出：照樣變身機兵 → 機兵普攻 → 啟明之音\n▸ 交棒前協奏沒滿：不切人，持續補（技能好了放技能，否則普攻），最多 15 秒，還沒滿照樣交棒\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場等怪\n　新的一場最多等 3 秒讀到怪才開打（出場演出中打不到，協奏不會漲），讀不到這次先不動\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定就按一次中鍵，等 0.3 秒讀畫面確認，還沒鎖到才再按\n　按住攻擊（蓄力／重擊）期間不按中鍵\n▸ 沒怪等下一隻\n　一般模式讀不到怪 1.5 秒、或隊伍 HUD 8 秒不見，就暫停這一棒，等下一隻最多 20 秒\n　出現後再等 1.5 秒，中鍵鎖定新目標（最多 3 下）接著打；20 秒都沒出現才收手\n▸ 自動收手\n　有血條但 4 秒鎖不到，就中斷交回框架，不空揮\n　一般模式收手後，下次從啟動軸莫寧起手\n▸ 刷 4C\n　Boss 血條 1 秒讀不到、或隊伍 HUD 8 秒不見，就收手並通知框架\n　中斷後下次從中斷的那棒接著打；愛彌斯爆發中斷時已做的不重做：\n　二段大招已解鎖直接放，一段大招已放過從機兵強化技能接\n　同一棒連續中斷 3 次改從循環軸開頭打\n▸ 新的一場判定\n　距上次動作超過 8 秒、手動關掉再開自動戰鬥、刷聲骸重開，都會從啟動軸重跑\n　任務暫停超過 10 秒，該棒作廢重來\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 琳奈不自動處決，Boss 飛起來時可以手動按 F 處決打斷，讓琳奈攢能量\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【1.0.0】\n▸ 首次發布\n━━━━━━━━━━━━━━━━━━\n",
+          "description": "【场景】矩阵、深塔、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜愛彌斯／琳奈／莫寧\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【矩陣】【深塔】【海墟上半】【海墟下半】\n以上場景可完整跑完，海墟上半首輪表現較差\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 三人都要在隊，少任何一人就交回框架原生邏輯\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n\n【作者隊伍配置】\n▸ 愛彌斯（主C）\n　共鳴鏈：3 鏈\n　武器：專武 精1\n　共鳴效率：130%\n▸ 琳奈\n　共鳴鏈：0 鏈\n　武器：專武 精1\n　共鳴效率：125.2%\n▸ 莫寧\n　共鳴鏈：1 鏈\n　武器：專武 精1\n　共鳴效率：面板 247.4%（套裝效果與被動另加共 20%，實際約 267%）\n　原作者建議面板 240% 以上（實際 260% 以上）\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要，愛彌斯一段／二段大招都要放）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】莫寧起手\n▸ 莫寧：地面普攻×3 → 重擊升空 → 空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：R → E → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發（一段大招後多一下機兵強化重擊）→ 協奏滿變奏莫寧\n　接下方循環軸第一棒\n\n【循環軸】莫寧起手（愛彌斯爆發收尾變奏莫寧接回這裡）\n▸ 莫寧：（變奏入場在空中）空中普攻×3 → E → 空中重擊 → R → 聲骸 → 協奏滿變奏琳奈\n▸ 琳奈：E → 切愛彌斯（不變奏）\n▸ 愛彌斯：人形普攻1—4 → 切琳奈\n▸ 琳奈：R → 三級蓄力（途中放聲骸）→ 重擊出手 → 跳躍×3 → 普攻下砸 → 協奏滿變奏愛彌斯\n▸ 愛彌斯：爆發 → 協奏滿變奏莫寧\n\n【愛彌斯爆發】\n人形普攻2—4 → 處決 → 聲骸 → 一段大招 →（啟動軸才有：機兵強化重擊）→ 機兵強化技能\n→ 人形普攻2—4 → 人形強化技能 → 機兵強化重擊 → 二段大招 → 技能變身機兵\n→ 機兵普攻2—3 → 技能：啟明之音\n\n💡 二段大招要共鳴率 4 格＋同步率滿 200 才解鎖\n　一段大招 +1（變奏入場 15 秒內放再 +1）、機兵強化技能 +1、人形強化技能 +1\n　變奏沒吃到會少 1 格，二段大招放不出\n💡 變奏交棒都要協奏滿才切：頭像光圈連 2 幀且讀數 ≥ 90%，或讀數連 2 次滿\n💡 每次切人都會讀畫面確認上場的是誰，沒切上去等 HUD 回來重切，最多 2 次\n💡 處決留給愛彌斯爆發開頭，琳奈、莫寧不處決（切人時框架自動連按 F 已關閉）\n💡 琳奈回路條滿才開始蓄力，按住到重擊出手才放開，蓄力途中按聲骸\n💡 琳奈重擊出手後要先進加速狀態才跳，跳到回路條用完再下砸\n💡 莫寧重擊升空按住到離地或回路條用掉就放開\n💡 莫寧空中重擊按住滿 1.85 秒後協奏跳起才算打中，打中就放開，立刻接 R 取消後搖\n💡 人形強化技能只在強化圖示亮時按，不會放成普通技能\n💡 二段大招先確認圖示真的亮才按，避免把剛轉好的一段大招放掉\n💡 二段大招演出中就連按技能，演出一結束直接變身機兵\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 莫寧重擊升空沒飛起來：重擊已出就不點、多等 1.5 秒；重擊沒出就 A 到回路條滿再試一次\n▸ 莫寧循環變奏入場不在空中：改走地面普攻×3 → 重擊升空\n▸ 莫寧空中重擊沒打中：人還在空中、且 R 給的協奏補不滿時，再按一次空中重擊；之後照樣接 R，缺的協奏在交棒前補\n▸ 琳奈 R 在入場動畫中沒放出：重試 2 次；還是沒放出就在跳躍下砸後補放\n▸ 琳奈回路條沒滿：補放 E 再等一次，再沒滿就照常蓄力\n▸ 琳奈沒進加速狀態：不跳，直接往下走\n▸ 琳奈循環變奏入場的 E：連按到進冷卻才切（最多 1.8 秒）\n▸ 琳奈下砸後協奏沒滿：1.5 秒後放 E 補；讀數已到 85% 再多等 2 秒\n▸ 愛彌斯一段大招冷卻沒好：邊 A 邊等，最多 3 秒\n▸ 愛彌斯開頭沒處決到：人形強化技能前再試一次\n▸ 愛彌斯機兵強化技能圖示滅了但沒演出：重放一次\n▸ 愛彌斯人形強化技能圖示沒亮：邊 A 邊等最多 7 秒，沒亮就不按\n▸ 愛彌斯強化重擊 3.6 秒內沒亮：放開，不白按\n▸ 二段大招沒解鎖：最多補 2 輪（A → 強化技能 → 強化重擊）；補的重擊沒出就不按大招\n▸ 二段大招沒放出：照樣變身機兵 → 機兵普攻 → 啟明之音\n▸ 交棒前協奏沒滿：不切人，持續補（技能好了放技能，否則普攻），最多 15 秒，還沒滿照樣交棒\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場等怪\n　新的一場最多等 3 秒讀到怪才開打（出場演出中打不到，協奏不會漲），讀不到這次先不動\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定就按一次中鍵，等 0.3 秒讀畫面確認，還沒鎖到才再按\n　按住攻擊（蓄力／重擊）期間不按中鍵\n▸ 沒怪等下一隻\n　一般模式讀不到怪 1.5 秒、或隊伍 HUD 8 秒不見，就暫停這一棒，等下一隻最多 20 秒\n　出現後再等 0.8 秒，中鍵鎖定新目標（最多 3 下）接著打；20 秒都沒出現才收手\n▸ 自動收手\n　有血條但 4 秒鎖不到，就中斷交回框架，不空揮\n　一般模式收手後，下次從啟動軸莫寧起手\n▸ 刷 4C\n　Boss 血條 1 秒讀不到、或隊伍 HUD 8 秒不見，就收手並通知框架\n　中斷後下次從中斷的那棒接著打；愛彌斯爆發中斷時已做的不重做：\n　二段大招已解鎖直接放，一段大招已放過從機兵強化技能接\n　同一棒連續中斷 3 次改從循環軸開頭打\n▸ 新的一場判定\n　距上次動作超過 8 秒、手動關掉再開自動戰鬥、刷聲骸重開，都會從啟動軸重跑\n　任務暫停超過 10 秒，該棒作廢重來\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 琳奈不自動處決，Boss 飛起來時可以手動按 F 處決打斷，讓琳奈攢能量\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【1.1.0】\n▸ 莫寧重擊升空：按住期間一判定離地就放開（原本多半按滿 1.5 秒上限）\n▸ 莫寧空中重擊：按住滿 1.85 秒後協奏跳起才算打中（原 1.5 秒，避免普攻協奏晚到被誤判、重擊被取消）\n▸ 莫寧空中重擊沒打中、人還在空中且 R 補不滿協奏：再按一次空中重擊\n▸ 愛彌斯機兵強化技能後的人形普攻縮短（1.0 → 0.6 秒），之後照樣邊 A 邊等強化技能亮\n▸ 一般模式下一隻出現後，等待 1.5 → 0.8 秒就接著打\n【1.0.0】\n▸ 首次發布\n━━━━━━━━━━━━━━━━━━\n",
           "author": "奉眠",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "team": "Aemeath, Lynae, Mornye",
           "members": [
             "Aemeath",
             "Lynae",
             "Mornye"
           ],
-          "size": 52835,
-          "sizeFormatted": "51.60 KB",
-          "timestamp": 1796221612,
-          "modifiedAt": "2026-12-02T14:26:52.000Z",
+          "size": 53779,
+          "sizeFormatted": "52.52 KB",
+          "timestamp": 1797768703,
+          "modifiedAt": "2026-12-20T12:11:43.000Z",
           "scenes": [
             "矩阵",
             "深塔",
@@ -348,8 +348,9 @@
             "海墟下半"
           ],
           "difficulty": "高容错",
-          "assetName": "Aemeath_Lynae_Mornye_1.0.0_4d2d972e.zip",
-          "downloadCount": 16
+          "assetName": "Aemeath_Lynae_Mornye_1.1.0_6c0391a4.zip",
+          "downloadCount": 19,
+          "downloadCountOffset": 19
         }
       ]
     },
@@ -389,7 +390,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_1.0.0_431bee21.zip",
-          "downloadCount": 24
+          "downloadCount": 26
         },
         {
           "filename": "Augusta_Iuno_Shorekeeper_楽山_2.1.1.zip",
@@ -416,7 +417,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_2.1.1_ada75017.zip",
-          "downloadCount": 37,
+          "downloadCount": 40,
           "downloadCountOffset": 35
         }
       ]
@@ -457,7 +458,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Brant_Changli_Lupa_1.0.0_f2f19c0e.zip",
-          "downloadCount": 27
+          "downloadCount": 29
         }
       ]
     },
@@ -495,7 +496,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Buling_Hsin_Rover_1.0.1_3bca2f1e.zip",
-          "downloadCount": 32
+          "downloadCount": 34
         },
         {
           "filename": "心卜雷_亦_1.0.0.zip",
@@ -520,7 +521,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Buling_Hsin_Rover_1.0.0_3e5ef684.zip",
-          "downloadCount": 35
+          "downloadCount": 37
         }
       ]
     },
@@ -560,7 +561,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Hsin_Suisui_1.2.0_2aba3ab4.zip",
-          "downloadCount": 30
+          "downloadCount": 32
         }
       ]
     },
@@ -600,7 +601,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Lucy_Rebecca_1.0.0_bbd4261f.zip",
-          "downloadCount": 25
+          "downloadCount": 27
         }
       ]
     },
@@ -640,7 +641,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Buling_Phrolova_Verina_1.2.0_f7e888e6.zip",
-          "downloadCount": 21
+          "downloadCount": 23
         }
       ]
     },
@@ -680,7 +681,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Camellya_Sanhua_Verina_1.0.0_d7549e91.zip",
-          "downloadCount": 34
+          "downloadCount": 36
         }
       ]
     },
@@ -720,7 +721,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Buling_Phrolova_1.1.0_995b028a.zip",
-          "downloadCount": 28
+          "downloadCount": 31
         }
       ]
     },
@@ -760,7 +761,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Galbrena_Phrolova_1.1.0_893b15e1.zip",
-          "downloadCount": 23
+          "downloadCount": 25
         }
       ]
     },
@@ -800,7 +801,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cantarella_Jinhsi_Phrolova_1.1.0_7e3cc9ca.zip",
-          "downloadCount": 26
+          "downloadCount": 28
         }
       ]
     },
@@ -840,7 +841,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cantarella_Mornye_Phrolova_1.1.1_0fbac0b0.zip",
-          "downloadCount": 33
+          "downloadCount": 36
         },
         {
           "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.0.zip",
@@ -865,7 +866,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
-          "downloadCount": 9
+          "downloadCount": 12
         }
       ]
     },
@@ -905,7 +906,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Carlotta_Buling_Zhezhi_1.0.0_82251389.zip",
-          "downloadCount": 32
+          "downloadCount": 34
         }
       ]
     },
@@ -945,7 +946,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_f1486599.zip",
-          "downloadCount": 29
+          "downloadCount": 31
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_宇哥哥_1.0.0.zip",
@@ -972,7 +973,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_0a369ace.zip",
-          "downloadCount": 29
+          "downloadCount": 31
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_楽山_1.0.0.zip",
@@ -999,34 +1000,36 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Chisa_Ciaccona_1.0.0_76919e88.zip",
-          "downloadCount": 44
+          "downloadCount": 46
         },
         {
-          "filename": "卡夏千_奉眠_2.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cartethyia_Chisa_Ciaccona_2.0.0_b2e16845.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cartethyia_Chisa_Ciaccona_2.0.0_b2e16845.zip",
+          "filename": "卡夏千_奉眠_2.1.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cartethyia_Chisa_Ciaccona_2.1.0_d7a22d88.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cartethyia_Chisa_Ciaccona_2.1.0_d7a22d88.zip",
           "name": "卡夏千",
-          "description": "【场景】矩阵、深塔、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜卡提希婭／夏空／千咲\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【矩陣】【深塔】【海墟下半】\n以上場景可完整跑完\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n▸ 軸為 25 秒雙下落軸，每一棒的時序都是初估值，實測校準過但不同練度可能有落差\n\n【作者隊伍配置】\n▸ 卡提希婭（主C）\n　共鳴鏈：2\n　武器：專武 精1\n　共鳴效率：134.4%\n▸ 夏空\n　共鳴鏈：0\n　武器：專武 精1\n　共鳴效率：130.8%\n▸ 千咲\n　共鳴鏈：3\n　武器：專武 精1\n　共鳴效率：148.8%\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】卡提起手\n▸ 卡提：E → Q → 切夏空\n　接下方循環軸第一棒\n\n【循環軸】夏空起手（卡提收尾 E 變奏夏空接回這裡）\n▸ 夏空：A落 → A4 → 跳A → 切千咲\n▸ 千咲：空中E → A3 → 切夏空\n▸ 夏空：Q → A落 → A4 → 跳A → 切千咲\n▸ 千咲：A4 → A落 → 切夏空\n▸ 夏空：A落 → A4 → 跳重擊 → 切千咲\n▸ 千咲：Q → R → 切夏空\n▸ 夏空：R → 協奏滿變奏千咲\n▸ 千咲：強化E → 切卡提\n▸ 卡提：A2A3 → 切千咲\n▸ 千咲：A2（複查強化E）→ 切卡提\n▸ 卡提：A4 → 切千咲\n▸ 千咲：A3 電鋸終結 → 協奏滿變奏卡提\n▸ 卡提：跳A → E → R 變身 → E1＋E2 → 切千咲\n▸ 千咲：E → A3 → 切芙\n▸ 芙：A3A4 → 切千咲\n▸ 千咲：A4 → A落 → 切芙\n▸ 芙：A5 → R 切小卡 → 3A → 重擊 → 跳A → R 變芙 → 5A → R2 終結 → E → Q（能放才放）→ 協奏滿變奏夏空\n\n💡 變奏交棒共 3 次（夏空→千咲、千咲→卡提、芙→夏空），都要協奏滿才切，認頭像光圈＋讀數\n　讀數卡在 0.99 但光圈已滿，視為已滿\n💡 每次切人都會讀畫面確認上場的是誰，切失敗最多重切 3 次\n💡 夏空 R 後留場演奏，演奏中普攻不漲協奏，所以協奏在 R 之前就補滿\n💡 夏空每次上場回路應該 +1 格，沒長就補點 A\n💡 千咲強化E 只在看到粉圈時按，下一次上場會複查有沒有被吞\n💡 變奏卡提 E 與 R 之間不按 Q，聲骸放在啟動軸 E＋Q 與循環收尾\n💡 每個 E 讀冷卻確認放出，每個 R 確認演出開始並等演出結束\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 夏空回路沒長：補點 A 最多約 0.6 秒\n▸ 夏空跳重擊前回路少於 2 格：跳過重擊直接往下走\n▸ 夏空 R 前協奏沒滿：差一點原地普攻補（最多 3 下），差多跳A 下落補，上限 4 秒\n▸ 千咲 R 演完回路條太短：E 好了就補一下 E；E 冷卻中留給強化E 那棒處理\n▸ 變奏卡提時已經是芙：跳過變身\n▸ 變身 R 沒出演出：等 R 好了補按\n▸ 劍切後 R 沒切回小卡：決意滿直接 R2；沒滿補按 R 切回小卡，切不回去直接走芙段\n▸ 芙收尾時決意已滿：直接 R2；決意沒滿絕不按 R2\n▸ 變奏前協奏補不滿：最多等 6 秒（夏空演奏中最多 1 秒）就切\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場等怪\n　新的一場最多等 3 秒讀到怪，讀到後沒鎖定就按一次中鍵\n▸ 鎖定丟失自動重鎖\n　連續兩次檢查都沒鎖定才按中鍵，按一次等 0.8 秒確認，一次失鎖最多按 3 下\n　夏空演奏中畫面沒有鎖定標記，這段不檢查鎖定\n▸ 沒怪等下一隻\n　一般模式讀不到怪 1.5 秒就暫停，等下一隻最多 20 秒，出現後再等 1.5 秒接著打\n▸ 自動收手\n　有血條但 4 秒鎖不到、或隊伍 HUD 8 秒不見（過場／結算），就中斷交回框架，不空揮\n　收手時夏空還在演奏，會先切回卡提\n▸ 刷 4C\n　Boss 血條 1 秒讀不到就收手並通知框架\n　中斷後下次從中斷的那棒接著打；卡提變身後的段落中斷會退回變奏卡提那棒重打；R2 已放過的那圈跳過芙段\n　同一棒連續中斷 3 次改從循環軸開頭打\n▸ 新的一場判定\n　距上次動作超過 8 秒、手動關掉再開自動戰鬥、刷聲骸重開，都會從啟動軸重跑\n　任務暫停超過 10 秒，該棒作廢重來\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 作者實測一圈約 51.5 秒（含約 15 秒大招演出）\n▸ 已知問題：開場第一圈夏空回路常常不長（會補 A 或跳過重擊）；戰鬥結束時偶爾切千咲失敗，交由框架處理\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【2.0.0】\n▸ 軸整條換成長風ei 25 秒雙下落軸（原為 4R8 下落軸）\n　啟動軸：卡提 E＋Q 起手\n　循環軸：卡提收尾 E 變奏夏空接回\n▸ 切人改按角色名辨識，編隊順序不限（原需 1 卡提／2 夏空／3 千咲）\n▸ 讀屏保底：劍位、形態、決意、千咲粉圈／回路條、夏空回路、R 演出補放\n▸ 新增保護機制：新的一場判定、開場等怪鎖定、鎖定丟失重鎖、沒怪等下一隻／收手、暫停偵測、4C 中斷續打\n▸ 變奏交棒改為協奏滿才切（光圈＋讀數），0.99 壓值也算滿\n▸ 夏空：R 前補協奏、回路沒長補 A、回路少於 2 格跳過重擊、演奏中不看鎖定、收手時演奏中先切走\n▸ 千咲：強化E 複查只認粉圈\n▸ 中鍵重鎖改為按一次等 0.8 秒確認，一次失鎖最多 3 下（避免來回開關鎖定）\n▸ 變奏卡提 E 與 R 之間不按 Q\n━━━━━━━━━━━━━━━━━━\n",
+          "description": "【场景】矩阵、深塔、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜卡提希婭／夏空／千咲\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【矩陣】【深塔】【海墟上半】【海墟下半】\n以上場景可完整跑完，海墟上半首輪表現較差\n\n【軸來源】B站 长风ei【卡夏千】25s双下落进阶教学\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n▸ 軸為 25 秒雙下落軸，每一棒的時序都是初估值，實測校準過但不同練度可能有落差\n\n【作者隊伍配置】\n▸ 卡提希婭（主C）\n　共鳴鏈：2\n　武器：專武 精1\n　共鳴效率：134.4%\n▸ 夏空\n　共鳴鏈：0\n　武器：專武 精1\n　共鳴效率：130.8%\n▸ 千咲\n　共鳴鏈：3\n　武器：專武 精1\n　共鳴效率：148.8%\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】卡提起手\n▸ 卡提：E → Q → 切夏空\n　接下方循環軸第一棒\n\n【循環軸】夏空起手（卡提收尾 E 變奏夏空接回這裡）\n▸ 夏空：A落 → A4 → 跳A → 切千咲\n▸ 千咲：空中E → A3 → 切夏空\n▸ 夏空：Q → A落 → A4 → 跳A → 切千咲\n▸ 千咲：A4 → A落 → 切夏空\n▸ 夏空：A落 → A4 → 跳重擊 → 切千咲\n▸ 千咲：Q → R → 切夏空\n▸ 夏空：（協奏沒滿先 E）→ R → 協奏滿變奏千咲\n▸ 千咲：強化E → 切卡提\n▸ 卡提：A2A3 → 切千咲\n▸ 千咲：A2（複查強化E）→ 切卡提\n▸ 卡提：A4 → 切千咲\n▸ 千咲：A3 電鋸終結 → 協奏滿變奏卡提\n▸ 卡提：跳A → E → R 變身 → E1＋E2 → 切千咲\n▸ 千咲：E → A3 → 切芙\n▸ 芙：A3A4 → 切千咲\n▸ 千咲：A4 → A落 → 切芙\n▸ 芙：A5 → R 切小卡 → 3A → 重擊 → 跳A → R 變芙 → 5A → R2 終結 → E → Q（能放才放）→ 協奏滿變奏夏空\n\n💡 變奏交棒共 3 次（夏空→千咲、千咲→卡提、芙→夏空），都要協奏滿才切，認頭像光圈＋讀數\n　讀數卡在 0.99 但光圈已滿，視為已滿\n💡 每次切人都會讀畫面確認上場的是誰，切失敗最多重切 3 次\n💡 夏空大招是硬控，演奏中普攻不漲協奏；大招本身約補 20～30% 協奏，所以開大前協奏到 80% 就開，不用補到滿\n💡 夏空每次上場回路應該 +1 格，沒長就補點 A\n💡 千咲強化E 只在看到粉圈時按，下一次上場會複查有沒有被吞\n💡 變奏卡提 E 與 R 之間不按 Q，聲骸放在啟動軸 E＋Q 與循環收尾\n💡 每個 E 讀冷卻確認放出，每個 R 確認演出開始並等演出結束\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 夏空回路沒長：補點 A 最多約 0.6 秒\n▸ 夏空跳重擊前回路少於 2 格：跳過重擊直接往下走\n▸ 夏空開大前協奏沒滿：先放 E；到 80% 直接開大，不到 80% 跳A 下落補到 80%，上限 4 秒\n▸ 千咲 R 演完回路條太短：E 好了就補一下 E；E 冷卻中留給強化E 那棒處理\n▸ 變奏卡提時已經是芙：跳過變身\n▸ 變身 R 沒出演出：等 R 好了補按\n▸ 劍切後 R 沒切回小卡：決意滿直接 R2；沒滿補按 R 切回小卡，切不回去直接走芙段\n▸ 芙收尾時決意已滿：直接 R2；決意沒滿絕不按 R2\n▸ 變奏前協奏補不滿：最多等 6 秒（夏空演奏中最多 1 秒）就切\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 開場等怪\n　新的一場最多等 3 秒讀到怪，讀到後沒鎖定就按一次中鍵\n▸ 鎖定丟失自動重鎖\n　連續兩次檢查都沒鎖定才按中鍵，按一次等 0.8 秒確認，一次失鎖最多按 3 下\n　夏空演奏中畫面沒有鎖定標記，這段不檢查鎖定\n▸ 沒怪等下一隻\n　一般模式讀不到怪 1.5 秒就暫停，等下一隻最多 20 秒，出現後再等 1.5 秒接著打\n▸ 自動收手\n　有血條但 4 秒鎖不到、或隊伍 HUD 8 秒不見（過場／結算），就中斷交回框架，不空揮\n　收手時夏空還在演奏，會先切回卡提\n▸ 刷 4C\n　Boss 血條 1 秒讀不到就收手並通知框架\n　中斷後下次從中斷的那棒接著打；卡提變身後的段落中斷會退回變奏卡提那棒重打；R2 已放過的那圈跳過芙段\n　同一棒連續中斷 3 次改從循環軸開頭打\n▸ 新的一場判定\n　距上次動作超過 8 秒、手動關掉再開自動戰鬥、刷聲骸重開，都會從啟動軸重跑\n　任務暫停超過 10 秒，該棒作廢重來\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 作者實測一圈約 51 秒（含約 15 秒大招演出）\n▸ 已知問題：開場第一圈夏空回路常常不長（會補 A 或跳過重擊）；戰鬥結束時偶爾切千咲失敗，交由框架處理\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【2.1.0】\n▸ 夏空開大照原作者影片：協奏沒滿先放 E 再開大\n▸ 夏空開大門檻從協奏滿改為 80%（大招本身約補 20～30%），不到 80% 才跳A 補\n▸ 夏空 E 後多等 0.3 秒才按 R，避免大招第一下被吃\n【2.0.0】\n▸ 軸整條換成長風ei 25 秒雙下落軸（原為 4R8 下落軸）\n　啟動軸：卡提 E＋Q 起手\n　循環軸：卡提收尾 E 變奏夏空接回\n▸ 切人改按角色名辨識，編隊順序不限（原需 1 卡提／2 夏空／3 千咲）\n▸ 讀屏保底：劍位、形態、決意、千咲粉圈／回路條、夏空回路、R 演出補放\n▸ 新增保護機制：新的一場判定、開場等怪鎖定、鎖定丟失重鎖、沒怪等下一隻／收手、暫停偵測、4C 中斷續打\n▸ 變奏交棒改為協奏滿才切（光圈＋讀數），0.99 壓值也算滿\n▸ 夏空：R 前補協奏、回路沒長補 A、回路少於 2 格跳過重擊、演奏中不看鎖定、收手時演奏中先切走\n▸ 千咲：強化E 複查只認粉圈\n▸ 中鍵重鎖改為按一次等 0.8 秒確認，一次失鎖最多 3 下（避免來回開關鎖定）\n▸ 變奏卡提 E 與 R 之間不按 Q\n━━━━━━━━━━━━━━━━━━\n",
           "author": "奉眠",
-          "version": "2.0.0",
+          "version": "2.1.0",
           "team": "Cartethyia, Chisa, Ciaccona",
           "members": [
             "Cartethyia",
             "Chisa",
             "Ciaccona"
           ],
-          "size": 41742,
-          "sizeFormatted": "40.76 KB",
-          "timestamp": 1797088278,
-          "modifiedAt": "2026-12-12T15:11:18.000Z",
+          "size": 44300,
+          "sizeFormatted": "43.26 KB",
+          "timestamp": 1797768595,
+          "modifiedAt": "2026-12-20T12:09:55.000Z",
           "scenes": [
             "矩阵",
             "深塔",
+            "海墟上半",
             "海墟下半"
           ],
           "difficulty": "高容错",
-          "assetName": "Cartethyia_Chisa_Ciaccona_2.0.0_b2e16845.zip",
-          "downloadCount": 2
+          "assetName": "Cartethyia_Chisa_Ciaccona_2.1.0_d7a22d88.zip",
+          "downloadCount": 9,
+          "downloadCountOffset": 9
         }
       ]
     },
@@ -1066,7 +1069,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Ciaccona_Rover_1.0.0_8e6f3811.zip",
-          "downloadCount": 25
+          "downloadCount": 27
         }
       ]
     },
@@ -1106,7 +1109,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Cartethyia_Ciaccona_Youhu_1.0.0_37e4fd14.zip",
-          "downloadCount": 30
+          "downloadCount": 32
         }
       ]
     },
@@ -1146,7 +1149,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Changli_Jinhsi_Verina_2.0.0_9d443950.zip",
-          "downloadCount": 30,
+          "downloadCount": 33,
           "downloadCountOffset": 29
         }
       ]
@@ -1185,7 +1188,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chisa_Hiyuki_Lucilla_1.0.0_61f7bf55.zip",
-          "downloadCount": 33
+          "downloadCount": 35
         }
       ]
     },
@@ -1225,7 +1228,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Chisa_Suisui_Yangyang_Xuanling_1.0.0_13b38d1f.zip",
-          "downloadCount": 23
+          "downloadCount": 25
         },
         {
           "filename": "Chisa_Suisui_Yangyang_Xuanling_楽山_4.1.0.zip",
@@ -1252,7 +1255,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
-          "downloadCount": 40,
+          "downloadCount": 43,
           "downloadCountOffset": 36
         }
       ]
@@ -1291,7 +1294,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chixia_Hiyuki_Youhu_1.0.0_17ae86bc.zip",
-          "downloadCount": 21
+          "downloadCount": 23
         }
       ]
     },
@@ -1329,7 +1332,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Chixia_Phrolova_Verina_1.0.1_67882e31.zip",
-          "downloadCount": 22
+          "downloadCount": 24
         }
       ]
     },
@@ -1369,7 +1372,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_c1ce0708.zip",
-          "downloadCount": 37
+          "downloadCount": 39
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -1396,7 +1399,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.0_c5844abc.zip",
-          "downloadCount": 21
+          "downloadCount": 23
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -1423,7 +1426,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_ed0ec4de.zip",
-          "downloadCount": 29
+          "downloadCount": 31
         }
       ]
     },
@@ -1463,7 +1466,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
-          "downloadCount": 22,
+          "downloadCount": 25,
           "downloadCountOffset": 21
         }
       ]
@@ -1504,7 +1507,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Galbrena_Qiuyuan_Shorekeeper_1.0.0_0868cd65.zip",
-          "downloadCount": 21
+          "downloadCount": 23
         }
       ]
     },
@@ -1544,7 +1547,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_fa0b513b.zip",
-          "downloadCount": 35
+          "downloadCount": 37
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
@@ -1571,7 +1574,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.1_db9e4ea4.zip",
-          "downloadCount": 29
+          "downloadCount": 31
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -1598,7 +1601,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.1.1_bd9ac058.zip",
-          "downloadCount": 33
+          "downloadCount": 35
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -1625,7 +1628,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_53e3efa7.zip",
-          "downloadCount": 19
+          "downloadCount": 21
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
@@ -1652,7 +1655,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.0_ca731642.zip",
-          "downloadCount": 18
+          "downloadCount": 20
         },
         {
           "filename": "0链绯洛穗三居合轮切轴_笑嘻Biss_1.0.6.zip",
@@ -1679,7 +1682,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.6_79f55716.zip",
-          "downloadCount": 68,
+          "downloadCount": 70,
           "downloadCountOffset": 32
         },
         {
@@ -1705,7 +1708,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
-          "downloadCount": 10
+          "downloadCount": 13
         }
       ]
     },
@@ -1745,7 +1748,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lucilla_Verina_1.0.0_c800584f.zip",
-          "downloadCount": 28
+          "downloadCount": 30
         }
       ]
     },
@@ -1785,7 +1788,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hiyuki_Lynae_Suisui_1.0.2_80a4e9be.zip",
-          "downloadCount": 20
+          "downloadCount": 22
         }
       ]
     },
@@ -1825,7 +1828,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Jinhsi_Shorekeeper_1.1.0_f0943b81.zip",
-          "downloadCount": 23
+          "downloadCount": 25
         }
       ]
     },
@@ -1865,7 +1868,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Rover_Suisui_1.1.0_86824ea6.zip",
-          "downloadCount": 23
+          "downloadCount": 25
         }
       ]
     },
@@ -1905,7 +1908,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.0_3a2b3ce7.zip",
-          "downloadCount": 25
+          "downloadCount": 29
         },
         {
           "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.0.zip",
@@ -1932,36 +1935,37 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Shorekeeper_Suoming_2.0.0_f99a3dd6.zip",
-          "downloadCount": 35
+          "downloadCount": 40
         },
         {
-          "filename": "心鎖守_奉眠_1.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Shorekeeper_Suoming_1.0.0_a6b83a56.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Shorekeeper_Suoming_1.0.0_a6b83a56.zip",
+          "filename": "心鎖守_奉眠_2.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Shorekeeper_Suoming_2.0.0_643b9bee.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Shorekeeper_Suoming_2.0.0_643b9bee.zip",
           "name": "心鎖守",
-          "description": "【场景】日常、矩阵、深塔、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜心／鎖暝／守岸人\n\n【軸來源】長風ei 11w 輪切軸（LQ），參考楽山代碼，經 AI 修改並實測\n\n【適用場景】【日常】【海墟】【深塔】【矩陣】\n日常、冥歌海墟、深塔、矩陣均已實測可完整跑完\n\n【適配說明】\n- 一號位：不限，程式按角色名切人，編隊順序不限\n- 共鳴鏈：守岸人需 3 鏈（程式按三鏈 R 回 20 協奏計算）；心、鎖暝為作者實測鏈數，更低未測試\n- 共鳴效率：以下為作者實測值，共效有溢出，請依自身練度調整\n\n【作者隊伍配置】\n- 心（主C）\n共鳴鏈：3 鏈\n武器：玉闕玄華 精1\n共鳴模態：同奏（必要）\n共鳴效率：119.2%\n- 鎖暝\n共鳴鏈：0 鏈\n武器：千古 精1\n主聲駭：暗鳥（必要）\n共鳴效率：130.8%\n- 守岸人\n共鳴鏈：3 鏈\n武器：星序協響 精1\n共鳴效率：269.4%\n⚠ 未滿 3 鏈：Hsin.py 的 SK_R_CON_GAIN 改成 0.08，否則 R 演出中會提前切人導致同奏鏈斷掉（作者無 2 鏈可實測）\n\n【基本設定】\n- 使用共鳴解放：開啟（必要）\n\n🔄 輪轉邏輯\n\n守岸人 → 鎖暝 → 心 → 鎖暝 → 心 → 守岸人\n- 守岸人\n啟動軸：E → 2A → 重擊 → R → 協奏滿變奏鎖暝\n循環軸：R 前協奏＋R 回復量足夠時，R 演出中直接切鎖暝；不夠則等演完補協奏\n- 鎖暝（念深）\nR → A → Q（暗鳥）→ 同奏切心\n- 心（應世相）\n聲駭 → 步紅塵 → R 轉相 → 照世相 E → 同奏切鎖暝\n- 鎖暝（旋雷破·同奏）\nA 到妄執滿 → 無捨念 → 按住刻心念 → 協奏滿變奏心\n- 心（照世相）\n統御眾機 → 臨寰宇 → [沒怪中鍵鎖敵 ≤3 秒] → 萬闕垂天 → 重擊 → E → 協奏滿變奏守岸人\n\n💡 每一棒交棒都只認頭像光圈，協奏不滿不切\n任何一棒普通入場，該圈同奏鏈會斷\n💡 守岸人 R 能量未滿時（例如剛進場的首輪啟動軸）最多等數秒，攢不到就不放，不影響後續同奏鏈\n💡 萬闕垂天後補重擊 → E，下一圈心1 少補普攻\n💡 開大前沒怪會中鍵重新鎖敵，時間到照放；等完會再確認 R 位，不會放成借相\n\n🎯 鎖定與收手\n\n- 鎖定丟失自動重鎖\n有血條但沒鎖定、或讀不到怪時，每 0.4 秒按一次中鍵重新鎖定\nBoss 戰不按\n- 沒怪自動收手\n5 秒讀不到怪，或有血條但 4 秒鎖不到，就中斷該圈交回框架，不空揮\n\n⚠ 使用注意\n- 程式不檢查心的形態，大世界連打或換場後，開自動戰鬥前請確認心的 R 位是「轉相」圖示（應世相）\n- 冥歌海墟建議選下半場：開場大招能量是滿的，啟動軸最順\n- 以上僅供參考，請自行測試你的角色能否穩定運行\n",
+          "description": "【场景】日常、深塔、矩阵、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜心／鎖暝／守岸人\n━━━━━━━━━━━━━━━━━━\n\n【軸來源】B站 穹垠青里【鸣潮实战教学】心锁守标准轴｜11.69万DPS\n\n【適用場景】【日常】【海墟】【深塔】【矩陣】\n日常、冥歌海墟、深塔、矩陣均已實測可完整跑完\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，共效有溢出，請依自身練度調整\n▸ 守岸人依鏈數選打法：預設 3 鏈＋專武\n　未滿 3 鏈請把 Hsin.py 的 SK_CHAIN 改成實際鏈數，啟動軸會改走快速版（作者無 2 鏈，未實測）\n\n【作者隊伍配置】\n▸ 心（主C）\n　共鳴鏈：3 鏈\n　武器：玉闕玄華 精1\n　共鳴模態：同奏（必要）\n　共鳴效率：119.2%\n▸ 鎖暝\n　共鳴鏈：0 鏈\n　武器：千古 精1\n　主聲駭：暗鳥（必要）\n　共鳴效率：130.8%\n▸ 守岸人\n　共鳴鏈：3 鏈\n　武器：星序協響 精1\n　共鳴效率：269.4%\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】守岸人起手\n▸ 守岸人\n　A1A2A3 → E → A1A2 → 重擊 → R → 協奏滿（光圈）直接 Q → 變奏鎖暝\n　R 演完沒滿：A 到迴路滿 → 強化重擊 → Q → 協奏滿變奏鎖暝\n▸ 鎖暝\n　Q（暗鳥）→ 閃避 → R → 同奏切心\n▸ 心（應世相）\n　重擊（步紅塵）→ Q → R 轉相 → E → 同奏切鎖暝\n▸ 鎖暝\n　A 到妄執滿 → E（無捨念）→ 重擊（刻心念）→ 協奏滿變奏心\n▸ 心（照世相）\n　A1A2 → 閃避 → A1A2A3 → 重擊（臨寰宇）→ [沒怪中鍵鎖敵 ≤3 秒] → 萬闕垂天\n　→ A1A2 → 閃避 → A1A2 → E → 協奏滿變奏守岸人\n\n【循環軸】守岸人起手（心收尾變奏守岸人接回這裡）\n▸ 守岸人：E → A → [協奏不到 45% 再補 A，最多 2 下] → Q → R → 演完協奏滿變奏鎖暝\n▸ 鎖暝：Q（暗鳥）→ 閃避 → R → 同奏切心\n▸ 心（應世相）：重擊（步紅塵）→ Q → R 轉相 → E → 同奏切鎖暝\n▸ 鎖暝：A 到妄執滿 → E（無捨念）→ 重擊（刻心念）→ 協奏滿變奏心\n▸ 心（照世相）：同啟動軸 → 協奏滿變奏守岸人\n\n💡 每一棒交棒都只認頭像光圈，協奏不滿不切\n　任何一棒普通入場，該圈同奏鏈會斷\n💡 守岸人不猜 R 回多少協奏，演完看光圈；R 前已經見光圈才在演出中直接切\n💡 暗鳥只點一下，沒出才再點；放出後閃避取消後搖再接 R\n💡 心照世相兩處閃避，有處決提示會改成處決\n💡 開大前沒怪會中鍵重新鎖敵，時間到照放；只認萬闕垂天圖示，不會放成借相\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 守岸人 R 沒亮：普攻／迴路滿打強化重擊攢能量，啟動軸最多 5 秒、循環軸 6 秒，放不出照常往下走\n▸ 守岸人 R 演完協奏沒滿：補到滿再切\n▸ 暗鳥放不出來：最多點 3 次就往下走，不會卡住\n▸ 鎖暝暗鳥後 R 圖示沒亮：不白按 R，直接普攻攢能量，最多約 9 秒，放不出就切心（該圈心拿不到同奏）\n▸ 心進場應世心沒滿：普攻補到花圖示亮再按住出步紅塵\n▸ 心轉相沒放出來：補到放出來為止，最多約 8 秒\n▸ 鎖暝妄執沒滿：普攻補到滿再出無捨念＋刻心念；變奏心前協奏沒滿，最多補 15 秒\n▸ 萬闕垂天圖示沒亮：普攻攢能量，最多 5 秒，還是沒有就這一輪不放\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定、或讀不到怪時，每 0.4 秒按一次中鍵重新鎖定\n　Boss 戰不按\n▸ 沒怪自動收手\n　5 秒讀不到怪，或有血條但 4 秒鎖不到，就中斷該圈交回框架，不空揮\n▸ 手動關掉再開自動戰鬥，會從啟動軸重跑\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 程式不檢查心的形態，大世界連打或換場後，開自動戰鬥前請確認心的 R 位是「轉相」圖示（應世相）\n▸ 冥歌海墟建議選下半場：開場大招能量是滿的，啟動軸最順\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【2.0.0】（相較 1.0.0）\n▸ 鎖暝、心換成 穹垠青里 心鎖守標準軸\n　鎖暝第一棒：R → A → Q → 改 Q（暗鳥）→ 閃避 → R\n　心應世相：聲骸 → 步紅塵 → R → E → 改 步紅塵 → Q → R → E\n　心照世相：A3 後閃避 → 改 A2 就閃避，之後 A1A2A3 → 臨寰宇\n　萬闕垂天後：重擊 → E → 改 A1A2 → 閃避 → A1A2 → E\n▸ 守岸人改照攻略依鏈數選打法\n　3 鏈循環：A1A2A3 → E → A1A2 → 重擊 → Q → R → 改 E → A → Q → R\n　R 前協奏不到 45% 多補 A，最多 2 下（實測不補會差一點沒滿）\n　不再用 SK_R_CON_GAIN 估算 R 回的協奏，改成演完看光圈\n　啟動軸 R 演完等光圈 0.15 秒 → 0.6 秒（修正光圈晚出時多打約 3 秒強化重擊）\n　新增 SK_CHAIN 設定，取代原本「未滿 3 鏈改 SK_R_CON_GAIN」的說明\n▸ 暗鳥改成點按（舊版連按像長按），沒出才再點，最多 3 次\n▸ 鎖暝暗鳥後 R 圖示沒亮就不連按 R，直接攢能量（修正白按約 1.5 秒）\n▸ 心照世相閃避處：有處決提示改成處決\n▸ 新增保底說明\n━━━━━━━━━━━━━━━━━━\n",
           "author": "奉眠",
-          "version": "1.0.0",
+          "version": "2.0.0",
           "team": "Hsin, Shorekeeper, Suoming",
           "members": [
             "Hsin",
             "Shorekeeper",
             "Suoming"
           ],
-          "size": 71779,
-          "sizeFormatted": "70.10 KB",
-          "timestamp": 1793893199,
-          "modifiedAt": "2026-11-05T15:39:59.000Z",
+          "size": 76321,
+          "sizeFormatted": "74.53 KB",
+          "timestamp": 1797768381,
+          "modifiedAt": "2026-12-20T12:06:21.000Z",
           "scenes": [
             "日常",
-            "矩阵",
             "深塔",
+            "矩阵",
             "海墟上半",
             "海墟下半"
           ],
           "difficulty": "高容错",
-          "assetName": "Hsin_Shorekeeper_Suoming_1.0.0_a6b83a56.zip",
-          "downloadCount": 53
+          "assetName": "Hsin_Shorekeeper_Suoming_2.0.0_643b9bee.zip",
+          "downloadCount": 58,
+          "downloadCountOffset": 58
         },
         {
           "filename": "心锁守轮椅轴日常.zip",
@@ -1990,7 +1994,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hsin_Shorekeeper_Suoming_1.0.1_a9a7ce23.zip",
-          "downloadCount": 24
+          "downloadCount": 28
         }
       ]
     },
@@ -2030,7 +2034,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Iuno_JingRan_Shorekeeper_1.0.0_728814ad.zip",
-          "downloadCount": 21
+          "downloadCount": 23
         }
       ]
     },
@@ -2070,7 +2074,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Iuno_Lynae_Verina_1.0.0_312bba60.zip",
-          "downloadCount": 20
+          "downloadCount": 22
         }
       ]
     },
@@ -2110,7 +2114,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Jiyan_Mortefi_Verina_1.0.0_b3d227b7.zip",
-          "downloadCount": 22
+          "downloadCount": 24
         }
       ]
     },
@@ -2150,7 +2154,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Mornye_Rebecca_1.0.0_3404b852.zip",
-          "downloadCount": 30
+          "downloadCount": 33
         }
       ]
     },
@@ -2190,7 +2194,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Rebecca_Shorekeeper_1.0.0_3a6840d8.zip",
-          "downloadCount": 29
+          "downloadCount": 32
         }
       ]
     },
@@ -2230,7 +2234,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Lucy_Rebecca_Verina_1.0.0_ac961820.zip",
-          "downloadCount": 28
+          "downloadCount": 30
         }
       ]
     },
@@ -2270,7 +2274,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Mortefi_Suisui_Yangyang_Xuanling_1.0.0_58a28729.zip",
-          "downloadCount": 24
+          "downloadCount": 26
         }
       ]
     },
@@ -2310,7 +2314,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Phoebe_Rover_Zani_1.0.0_8314f152.zip",
-          "downloadCount": 24
+          "downloadCount": 26
         },
         {
           "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
@@ -2337,7 +2341,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Phoebe_Rover_Zani_-_4_3_1.1.1_01f53e02.zip",
-          "downloadCount": 29
+          "downloadCount": 31
         }
       ]
     },
@@ -2377,7 +2381,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Phoebe_Verina_Zani_1.0.2_55a26577.zip",
-          "downloadCount": 34
+          "downloadCount": 36
         }
       ]
     },
@@ -2417,7 +2421,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Qiuyuan_Shorekeeper_Sigrika_1.1.1_98812152.zip",
-          "downloadCount": 30,
+          "downloadCount": 34,
           "downloadCountOffset": 28
         }
       ]
@@ -2460,7 +2464,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Qiuyuan_Verina_Sigrika_1.0.0_4fea180c.zip",
-          "downloadCount": 23
+          "downloadCount": 25
         }
       ]
     },
@@ -2498,7 +2502,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Sanhua_Suoming_Verina_1.0.0_077ef758.zip",
-          "downloadCount": 32
+          "downloadCount": 34
         }
       ]
     },
@@ -2540,7 +2544,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hsin_Suoming_Verina_1.0.0_d90ab6ef.zip",
-          "downloadCount": 58
+          "downloadCount": 62
         },
         {
           "filename": "心锁维矩阵2分4R_Spark_1.0.0.zip",
@@ -2567,7 +2571,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Suoming_Verina_1.0.0_e086f05c.zip",
-          "downloadCount": 18
+          "downloadCount": 22
         }
       ]
     },
@@ -2607,7 +2611,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Suisui_Verina_1.1.0_0ad482e2.zip",
-          "downloadCount": 43,
+          "downloadCount": 46,
           "downloadCountOffset": 42
         }
       ]
@@ -2647,7 +2651,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Hsin_Lily_Suoming_1.0.3_10b673c8.zip",
-          "downloadCount": 74,
+          "downloadCount": 78,
           "downloadCountOffset": 29
         }
       ]
@@ -2687,7 +2691,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Carlotta_Shorekeeper_Zhezhi_1.0.1_8254047d.zip",
-          "downloadCount": 26,
+          "downloadCount": 29,
           "downloadCountOffset": 1
         }
       ]
@@ -2727,7 +2731,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Galbrena_Lupa_Shorekeeper_1.0.0_3e4e5a2d.zip",
-          "downloadCount": 7
+          "downloadCount": 9
         }
       ]
     },
@@ -2765,7 +2769,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Hiyuki_Shorekeeper_Verina_1.0.0_17935eb6.zip",
-          "downloadCount": 15
+          "downloadCount": 17
         }
       ]
     },
@@ -2805,7 +2809,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Changli_Hiyuki_Jinhsi_1.3.2_82a34cb8.zip",
-          "downloadCount": 1
+          "downloadCount": 5
         }
       ]
     },
@@ -2821,32 +2825,75 @@
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Buling_Hsin_Suoming.json",
       "codes": [
         {
-          "filename": "心鎖卜_奉眠_1.0.0.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Hsin_Suoming_1.0.0_8c491959.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Hsin_Suoming_1.0.0_8c491959.zip",
+          "filename": "心鎖卜_奉眠_2.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Hsin_Suoming_2.0.0_2ef9f7fd.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Hsin_Suoming_2.0.0_2ef9f7fd.zip",
           "name": "心鎖卜",
-          "description": "【场景】日常、矩阵、深塔、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜心／鎖暝／卜靈\n━━━━━━━━━━━━━━━━━━\n\n【適用場景】【日常】【海墟下半】【深塔】【矩陣】\n日常、冥歌海墟下半、深塔、矩陣均已實測可完整跑完\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試（心 3 鏈開場重擊就滿，啟動軸依此設計）\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n▸ 卜靈 6 鏈「三才合一」是本隊核心：融合開陣後第 2 次變奏觸發，心1／心2 吃增傷\n\n【作者隊伍配置】\n▸ 心（主C）\n　共鳴鏈：3 鏈\n　武器：玉闕玄華 精1\n　共鳴模態：同奏（必要）\n　共鳴效率：119.2%\n▸ 鎖暝\n　共鳴鏈：0 鏈\n　武器：千古 精1\n　主聲駭：暗鳥（必要）\n　共鳴效率：【待確認】\n▸ 卜靈\n　共鳴鏈：6 鏈\n　武器：奇幻變奏 精3 或 探幽 精5\n　共鳴效率：【待確認】\n　主聲駭：解形煞\n　聲駭套裝：茜染懷想之花（43311）\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n▸ 戰鬥前後切換治療：關閉（開著會在開戰時把卜靈切上場，打亂啟動軸）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】心起手\n▸ 心（應世相）\n　重擊 → [有處決提示就處決] → E → 切鎖暝\n▸ 鎖暝\n　Q（暗鳥）→ 切卜靈\n▸ 卜靈\n　R（飛雷訣）→ A1A2 → 跳A → E → 跳A → 讀卦 → 重擊×2 湊少陽＋少陰 → 融合後協奏滿變奏心\n　（啟動軸不放 Q、不按收尾 R）\n▸ 心（應世相）\n　轉相亮著直接 R 轉相 → 同奏切鎖暝（沒亮才走 重擊 → Q → R）\n▸ 鎖暝\n　R → 同奏切心\n▸ 心（照世相）\n　A1A2 → 閃避 → A1A2 → 重擊（臨寰宇）→ [沒怪中鍵鎖敵 ≤3 秒] → 萬闕垂天 → 重擊 → E → 協奏滿變奏鎖暝\n\n【循環軸】鎖暝起手\n▸ 鎖暝：A1A2 → 閃避 → A → 切心\n▸ 心（應世相）：A1A2 → [墊應世心] → 切鎖暝\n▸ 鎖暝：A → [墊妄執到滿] → 切卜靈\n▸ 卜靈：A1A2 → 跳A → E → 跳A → 讀卦 → 重擊×2 湊少陽＋少陰 → Q → R（歸一開陣）→ 協奏滿變奏鎖暝\n▸ 鎖暝：E（無捨念）→ 重擊（刻心念）→ Q（暗鳥）→ 協奏滿變奏心\n▸ 心（應世相）：重擊（步紅塵）→ Q → R 轉相 → 同奏切鎖暝\n▸ 鎖暝：R → 同奏切心\n▸ 心（照世相）：同啟動軸 → 協奏滿變奏鎖暝\n\n💡 每一棒交棒都只認頭像光圈，協奏不滿不切\n　任何一棒普通入場，該圈同奏鏈會斷\n💡 卜靈卦象：A1A2、跳A、E 一路做完不停，最後只讀一次卦，算出最省的步驟\n　兩段重擊分開按，每段吃一組（同類→少陰，異類→少陽），不夠最多補 2 個卦\n　少陽／少陰會跨切人、跨圈保留，上一圈剩的會算進去\n💡 開陣前先墊：心a 墊應世心、鎖暝 a 墊妄執，進陣後心1 上場就滿、鎖暝直接出無捨念，不在陣裡補\n💡 心照世相中間那下閃避，有處決提示會改成處決\n💡 萬闕垂天演出中預輸入重擊，解凍後用 E 取消後搖\n💡 開大前沒怪會中鍵重新鎖敵，時間到照放；只認萬闕垂天圖示，不會放成借相\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 卜靈卦象湊不出少陽＋少陰／重擊沒吃到卦：不硬補，直接 Q → R，該圈不開陣\n▸ 卜靈沒融合：先打協奏到約 85% 再放 R，用 R 收尾補滿；R 後還沒滿就補打（不再按 R）\n▸ 鎖暝刻心念前妄執沒滿：普攻補到滿再出無捨念\n▸ 心進場應世心沒滿：普攻補到花圖示亮再按住出步紅塵\n▸ 心轉相沒放出來：補到放出來為止\n▸ 鎖暝 R 沒好：邊普攻邊等，最多約 9 秒，放不出就切心（該圈心照世相沒有同奏）\n▸ 萬闕垂天圖示沒亮：普攻攢能量，最多 5 秒，還是沒有就這一輪不放\n▸ 暗鳥放不出來：按到上限就往下走，不會卡住\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定、或讀不到怪時，每 0.4 秒按一次中鍵重新鎖定\n　Boss 戰不按\n▸ 沒怪自動收手\n　5 秒讀不到怪，或有血條但 4 秒鎖不到，就中斷該圈交回框架，不空揮\n▸ 手動關掉再開自動戰鬥，會從啟動軸重跑\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 程式不檢查心的形態，大世界連打或換場後，開自動戰鬥前請確認心的 R 位是「轉相」圖示（應世相）\n▸ 不適合刷 4C（作者實測效率差），刷聲骸請改用其他隊伍\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n━━━━━━━━━━━━━━━━━━\n",
+          "description": "【场景】日常、深塔、矩阵、海墟上半、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜心／鎖暝／卜靈\n━━━━━━━━━━━━━━━━━━\n\n【軸來源】B站 穹垠青里【鸣潮实战教学】心锁卜双变奏标准轴｜10.77万DPS\n\n【適用場景】【日常】【海墟】【深塔】【矩陣】\n日常、冥歌海墟、深塔、矩陣均已實測可完整跑完\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n▸ 卜靈 6 鏈「三才合一」是本隊核心：融合開陣後第 2 次變奏觸發，心1／心2 吃增傷\n\n【作者隊伍配置】\n▸ 心（主C）\n　共鳴鏈：3 鏈\n　武器：玉闕玄華 精1\n　共鳴模態：同奏（必要）\n　共鳴效率：119.2%\n▸ 鎖暝\n　共鳴鏈：0 鏈\n　武器：千古 精1\n　主聲駭：暗鳥（必要）\n　共鳴效率：【待確認】\n▸ 卜靈\n　共鳴鏈：6 鏈\n　武器：奇幻變奏 精3 或 探幽 精5\n　共鳴效率：【待確認】\n　主聲駭：解形煞\n　聲駭套裝：茜染懷想之花（43311）\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n▸ 戰鬥前後切換治療：關閉（開著會在開戰時切人，打亂啟動軸）\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】卜靈起手\n▸ 卜靈\n　A1A2 → 跳A → E → 跳A → 讀卦 → 重擊×2 湊少陽＋少陰 → Q → R（歸一開陣）→ 協奏滿變奏鎖暝\n▸ 鎖暝\n　Q（暗鳥）→ 閃避 → R → 變奏心\n▸ 心（應世相）\n　普攻補滿應世心 → 重擊（步紅塵）→ Q → R 轉相 → E → 變奏鎖暝\n▸ 鎖暝\n　[妄執沒滿先補] → E（無捨念）→ 重擊（刻心念）→ 協奏滿變奏心\n▸ 心（照世相）\n　A1A2 → 閃避 → A1A2 → 重擊（臨寰宇）→ [沒怪中鍵鎖敵 ≤3 秒] → 萬闕垂天 → 重擊 → E → 協奏滿變奏鎖暝\n\n【循環軸】鎖暝起手\n▸ 鎖暝：普攻 19 下（陣外墊妄執）→ 切卜靈\n▸ 卜靈：A1A2 → 跳A → E → 跳A → 讀卦 → 重擊×2 湊少陽＋少陰 → Q → R（歸一開陣）→ 協奏滿變奏心\n▸ 心：只吃變奏入場，不出招 → 切鎖暝（8 秒內切回，接同奏）\n▸ 鎖暝：Q（暗鳥）→ 閃避 → R → 變奏心\n▸ 心（應世相）：重擊（步紅塵）→ Q → R 轉相 → E → 變奏鎖暝\n▸ 鎖暝：E（無捨念）→ 重擊（刻心念）→ 協奏滿變奏心\n▸ 心（照世相）：同啟動軸 → 協奏滿變奏鎖暝\n\n💡 雙變奏：卜靈不吃變奏，R 後把變奏給心；心吃兩次變奏入場，回路直接滿\n💡 每一棒交棒都只認頭像光圈，協奏不滿不切\n　任何一棒普通入場，該圈變奏／同奏鏈會斷\n💡 卜靈卦象：A1A2、跳A、E、跳A 一路做完不停，最後只讀一次卦，算出最省的步驟\n　兩段重擊分開按，每段吃一組（同類→少陰，異類→少陽），不夠最多補 2 個卦\n　重擊前先等落地、卦象穩定才按\n　少陽／少陰會跨切人、跨圈保留，上一圈剩的會算進去\n💡 鎖暝在陣外先墊妄執，刻心念那棒進場直接出無捨念，不在陣裡補\n💡 暗鳥只點一下，放出後閃避取消後搖再接 R\n💡 心照世相中間那下閃避，有處決提示會改成處決\n💡 萬闕垂天演出中預輸入重擊，解凍後用 E 取消後搖\n💡 開大前沒怪會中鍵重新鎖敵，時間到照放；只認萬闕垂天圖示，不會放成借相\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 卜靈卦象湊不出少陽＋少陰／重擊沒吃到卦：不硬補，直接 Q → R，該圈不開陣\n▸ 卜靈沒融合：先打協奏到約 85% 再放 R，用 R 收尾補滿；R 後還沒滿就補打（不再按 R）\n▸ 鎖暝刻心念前妄執沒滿：普攻補到滿再出無捨念\n▸ 心進場應世心沒滿：普攻補到花圖示亮再按住出步紅塵\n▸ 心轉相沒放出來：補到放出來為止\n▸ 鎖暝 R 沒好：邊普攻邊等，最多約 9 秒，放不出就切心（該圈心應世相沒有變奏入場）\n▸ 萬闕垂天圖示沒亮：普攻攢能量，最多 5 秒，還是沒有就這一輪不放\n▸ 暗鳥放不出來：最多點 2 次就往下走，不會卡住\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定、或讀不到怪時，每 0.4 秒按一次中鍵重新鎖定\n　Boss 戰不按\n▸ 沒怪自動收手\n　5 秒讀不到怪，或有血條但 4 秒鎖不到，就中斷該圈交回框架，不空揮\n▸ 手動關掉再開自動戰鬥，會從啟動軸重跑\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 程式不檢查心的形態，大世界連打或換場後，開自動戰鬥前請確認心的 R 位是「轉相」圖示（應世相）\n▸ 不適合刷 4C（作者實測效率差），刷聲骸請改用其他隊伍\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【3.0.0】（相較 2.0.0）\n▸ 軸整條換成 穹垠青里 心鎖卜雙變奏標準軸\n　啟動軸：心起手 → 改卜靈起手（卜靈 → 鎖暝 → 心 → 鎖暝 → 心）\n　循環軸：卜靈 R 後把變奏給心，心只吃變奏入場就切鎖暝接同奏\n　拿掉 鎖暝 A1A2 → 閃避 → A、心普通入場墊應世心 這兩段\n▸ 鎖暝同奏那棒：R → 改 Q（暗鳥）→ 閃避 → R\n▸ 鎖暝刻心念那棒不再放暗鳥\n▸ 心應世相：轉相後加放 E 再變奏鎖暝\n▸ 鎖暝循環開頭改成陣外固定打 19 下普攻墊妄執\n▸ 暗鳥改成只點一下（舊版連按像長按，拖慢 R），沒出才再點，最多 2 次\n▸ 卜靈重擊：按之前先等落地、卦象穩定；出手判斷改看按住期間最多的卦數，修正晚到的卦造成誤判沒出\n▸ 啟動軸卜靈：不再先放 R，Q 和收尾 R 照常放（跟循環一樣）\n\n【2.0.0】（相較 1.0.0）\n▸ 軸整條換成原作者最新版\n　啟動軸：卜靈起手 → 改心起手（心 → 鎖暝 → 卜靈 → 心 → 鎖暝 → 心）\n　循環軸鎖暝開頭：A1A2A3 → 處決 → A → 改 A1A2 → 閃避 → A\n　循環軸心普通入場：A4A1 → 改 A1A2\n　心應世相：A → 步紅塵 → R → A → E → 改 步紅塵 → Q → R（不再接 A、照世相 E）\n　心照世相：萬闕垂天前不放 Q，改為大招後預輸入重擊 → E 取消後搖\n▸ 卜靈卦象處理重寫（參考楽山 心卜穗 1.2.0）\n　舊：每次重擊前讀卦，剩 1 個不按\n　新：A1A2、跳A、E、跳A 一路做完，只讀一次卦，算最省步驟，兩段重擊分開湊少陽＋少陰，不夠最多補 2 個卦\n　湊不出就直接 Q → R，該圈不開陣，不再卡在補卦\n▸ 啟動軸卜靈：開頭先放 R，融合後協奏滿直接變奏心，不放 Q、不按收尾 R\n▸ 啟動軸心應世相：轉相亮著直接 R，不再補應世心、不按重擊\n▸ 新增開陣前先墊：循環心普通入場墊應世心、鎖暝普通入場墊妄執到滿\n▸ 心照世相中間的閃避：有處決提示改成處決\n▸ 卜靈 R 後補協奏不再重複按 R（修正白按約 1 秒）\n▸ 卜靈協奏判定：讀數卡在 0.99 但協奏環已滿時，視為已滿\n▸ 新增說明：需關閉「戰鬥前後切換治療」；不適合刷 4C\n━━━━━━━━━━━━━━━━━━\n",
           "author": "奉眠",
-          "version": "1.0.0",
+          "version": "2.0.0",
           "team": "Buling, Hsin, Suoming",
           "members": [
             "Buling",
             "Hsin",
             "Suoming"
           ],
-          "size": 57646,
-          "sizeFormatted": "56.29 KB",
-          "timestamp": 1797088185,
-          "modifiedAt": "2026-12-12T15:09:45.000Z",
+          "size": 63519,
+          "sizeFormatted": "62.03 KB",
+          "timestamp": 1797768273,
+          "modifiedAt": "2026-12-20T12:04:33.000Z",
           "scenes": [
             "日常",
-            "矩阵",
             "深塔",
+            "矩阵",
+            "海墟上半",
             "海墟下半"
           ],
           "difficulty": "高容错",
-          "assetName": "Buling_Hsin_Suoming_1.0.0_8c491959.zip",
-          "downloadCount": 1
+          "assetName": "Buling_Hsin_Suoming_2.0.0_2ef9f7fd.zip",
+          "downloadCount": 5,
+          "downloadCountOffset": 5
+        }
+      ]
+    },
+    {
+      "team": "Hsin, Mornye, Suoming",
+      "slug": "Hsin_Mornye_Suoming",
+      "members": [
+        "Hsin",
+        "Mornye",
+        "Suoming"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Hsin_Mornye_Suoming.json",
+      "codes": [
+        {
+          "filename": "心鎖莫_奉眠_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Mornye_Suoming_1.0.0_7ccef9ca.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Mornye_Suoming_1.0.0_7ccef9ca.zip",
+          "name": "心鎖莫",
+          "description": "【场景】日常、深塔、矩阵、海墟下半\n【难度】高容错\n\n【说明】\n鳴潮 工具｜心／鎖暝／莫寧\n━━━━━━━━━━━━━━━━━━\n\n【軸來源】B站 穹垠青里【鸣潮实战教学】心锁莫标准轴｜11.85万DPS\n\n【適用場景】【日常】【深塔】【矩陣】【海墟下半】\n\n【適配說明】\n▸ 一號位：不限，程式按角色名切人，編隊順序不限\n▸ 共鳴鏈：以下為作者實測鏈數，更低未測試\n▸ 共鳴效率：以下為作者實測值，請依自身練度調整\n▸ 心、鎖暝的時序沿用心鎖維實測值，莫寧段為新寫\n\n【作者隊伍配置】\n▸ 心（主C）\n　共鳴鏈：3 鏈\n　武器：玉闕玄華 精1\n　共鳴模態：同奏（必要）\n　共鳴效率：119.2%\n▸ 鎖暝\n　共鳴鏈：0 鏈\n　武器：千古 精1\n　主聲駭：暗鳥（必要）\n　共鳴效率：原作者建議 120% 以上\n▸ 莫寧\n　共鳴鏈：1 鏈\n　武器：專武 精1\n　共鳴效率：面板 247.4%（套裝效果與被動另加共 20%，實際約 267%）\n　原作者建議面板 240% 以上（實際 260% 以上）\n\n【基本設定】\n▸ 使用共鳴解放：開啟（必要）\n▸ 戰鬥前後切換治療：關閉\n\n━━━━━━━━━━━━━━━━━━\n🔄 輪轉邏輯\n━━━━━━━━━━━━━━━━━━\n\n【啟動軸】莫寧起手\n▸ 莫寧\n　地面 A1A2A3 → R → 重擊升空 → 空中 A1A2A3 → E → 重擊 → 協奏滿變奏鎖暝\n　接下方循環軸第二棒（鎖暝）\n\n【循環軸】莫寧起手（心收尾 E 變奏莫寧接回這裡）\n▸ 莫寧：R → A1A2A3 → E → 重擊 → Q → 協奏滿變奏鎖暝\n▸ 鎖暝：Q（暗鳥）→ 閃避 → R → 同奏切心\n▸ 心（應世相）：Q → 步紅塵 → R 轉相 → E → 同奏切鎖暝\n▸ 鎖暝：A 到妄執滿 → E（無捨念）→ 重擊（刻心念）→ 協奏滿變奏心\n▸ 心（照世相）：A 到第 5 顆雕像 → 閃避 → A 到第 7 顆 → 重擊（臨寰宇）→ [沒怪中鍵鎖敵 ≤3 秒] → 萬闕垂天 → 重擊 → E → 協奏滿變奏莫寧\n\n💡 每一棒交棒都只認頭像光圈，協奏不滿不切\n　任何一棒普通入場，該圈同奏鏈會斷\n💡 莫寧 R 後如果在地面，先 A 到迴路滿再重擊升空，才接空中 A1A2A3\n💡 莫寧空中重擊是蓄力型，按住到協奏上漲（打中）才鬆手\n💡 莫寧變奏入場在空中，不在她身上處決\n💡 心照世相中間那下閃避，有處決提示會改成處決\n💡 萬闕垂天演出中預輸入重擊，解凍後用 E 取消後搖\n💡 開大前沒怪會中鍵重新鎖敵，時間到照放；只認萬闕垂天圖示，不會放成借相\n\n━━━━━━━━━━━━━━━━━━\n🛡 保底（條件不符原軸時才觸發，不改順序）\n━━━━━━━━━━━━━━━━━━\n\n▸ 莫寧變奏入場 R 還沒亮：最多等約 1.2 秒；沒放出就在重擊後再看一次，亮了補放\n▸ 莫寧重擊升空沒飛起來：A 到迴路滿再試一次\n▸ 莫寧協奏沒滿：E 好了就放、迴路滿就重擊升空、其餘普攻；啟動軸上限 12 秒，循環軸 8 秒\n▸ 莫寧協奏補不滿：照樣切鎖暝（普通入場），鎖暝改成妄執滿點 E 進念深再放 R\n▸ 鎖暝 R 沒好：邊普攻邊等，最多約 9 秒，放不出就切心（該圈心應世相沒有同奏）\n▸ 鎖暝刻心念前妄執沒滿：普攻補到滿再出無捨念\n▸ 鎖暝變奏心前協奏沒滿：普攻＋再出無捨念／刻心念，最多 15 秒\n▸ 心進場應世心沒滿：普攻補到花圖示亮再按住出步紅塵\n▸ 心轉相沒放出來：補到放出來為止，最多約 8 秒\n▸ 心臨寰宇一直沒出手：這一輪不放萬闕垂天\n▸ 萬闕垂天圖示沒亮：普攻攢能量，最多 5 秒，還是沒有就這一輪不放\n▸ 心變奏莫寧前協奏沒滿：E 好了先補 E，其餘普攻，最多 1.5 秒\n▸ 暗鳥放不出來：按到上限就往下走，不會卡住\n▸ 追怪：Boss 被打遠時向前閃避（莫寧補協奏時協奏 1.5 秒沒漲、鎖暝 4.5 秒妄執沒滿），每段最多 3 次\n\n━━━━━━━━━━━━━━━━━━\n🎯 鎖定與收手\n━━━━━━━━━━━━━━━━━━\n\n▸ 鎖定丟失自動重鎖\n　有血條但沒鎖定、或讀不到怪時，每 0.4 秒按一次中鍵重新鎖定\n　Boss 戰不按\n▸ 沒怪自動收手\n　5 秒讀不到怪，或有血條但 4 秒鎖不到，就中斷該圈交回框架，不空揮\n　隊伍 HUD 8 秒不見（過場／結算）也中斷\n▸ 手動關掉再開自動戰鬥，會從啟動軸重跑\n\n━━━━━━━━━━━━━━━━━━\n⚠ 使用注意\n━━━━━━━━━━━━━━━━━━\n▸ 程式不檢查心的形態，大世界連打或換場後，開自動戰鬥前請確認心的 R 位是「轉相」圖示（應世相）\n▸ 未針對刷 4C 設計\n▸ 以上僅供參考，請自行測試你的角色能否穩定運行\n\n━━━━━━━━━━━━━━━━━━\n📝 版本更新\n━━━━━━━━━━━━━━━━━━\n\n【1.0.0】\n▸ 首次發布\n━━━━━━━━━━━━━━━━━━\n",
+          "author": "奉眠",
+          "version": "1.0.0",
+          "team": "Hsin, Mornye, Suoming",
+          "members": [
+            "Hsin",
+            "Mornye",
+            "Suoming"
+          ],
+          "size": 46019,
+          "sizeFormatted": "44.94 KB",
+          "timestamp": 1797768465,
+          "modifiedAt": "2026-12-20T12:07:45.000Z",
+          "scenes": [
+            "日常",
+            "深塔",
+            "矩阵",
+            "海墟下半"
+          ],
+          "difficulty": "高容错",
+          "assetName": "Hsin_Mornye_Suoming_1.0.0_7ccef9ca.zip",
+          "downloadCount": 0
         }
       ]
     }
