@@ -1,0 +1,39 @@
+{
+  "team": "JingRan, Mortefi, Shorekeeper",
+  "slug": "JingRan_Mortefi_Shorekeeper",
+  "members": [
+    "JingRan",
+    "Mortefi",
+    "Shorekeeper"
+  ],
+  "totalCodes": 1,
+  "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/JingRan_Mortefi_Shorekeeper.json",
+  "codes": [
+    {
+      "filename": "JingRan_Mortefi_Shorekeeper_SoukNow_1.0.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/JingRan_Mortefi_Shorekeeper_1.0.0_4a5b06a3.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/JingRan_Mortefi_Shorekeeper_1.0.0_4a5b06a3.zip",
+      "name": "JingRan_Mortefi_Shorekeeper",
+      "description": "【场景】矩阵、深塔\n【难度】低容错\n\n【说明】\n景莫守极速轮切合轴（守岸人合轴接力 + 莫特斐出场A/强化E/满协奏凶鹭 + 景燃四重击与自动处决）\n场景：矩阵/深塔\n样本：01景燃 60莫特斐 00守岸人\n位置：1号位景燃 2号位莫特斐 3号位守岸人\n共效：景燃130 莫特斐140 守岸人250\n持宏：景燃。建议 1 号位站景燃开局（开局景->闪切莫触发出场A->切守，0 延迟蹭协奏）。\n启动轴：守 A1A2 -> E -> 2A满回路 -> 重击1 -> R -> [合轴莫A+E回守] -> 3A闪AZ -> Q -> 变奏莫 -> 莫强化E -> R -> A+E打满协奏 -> 无常凶鹭Q -> 变奏景 -> 景Q -> R -> 按住左键四重击(含安全窗口自动处决) -> 满协奏补能 -> 变奏守。\n循环轴：守变奏入场 -> A1A2 -> E -> [合轴莫(出场A+E) -> 景(吃球+E/短A补能) -> 闪切莫(出场A) -> 回守] -> 2A满回路 -> 重击 -> Q -> R -> 变奏莫 -> 莫 -> 景 -> 变奏守。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；莫特斐推荐轻云出月+无常凶鹭，无严格武器限制。\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/3\n源工坊的极速合轴、零延迟蹭协奏及帧率要求，整理时按低容错标注，非作者实测评级。\n",
+      "author": "SoukNow",
+      "version": "1.0.0",
+      "team": "JingRan, Mortefi, Shorekeeper",
+      "members": [
+        "JingRan",
+        "Mortefi",
+        "Shorekeeper"
+      ],
+      "size": 51082,
+      "sizeFormatted": "49.88 KB",
+      "timestamp": 1797769031,
+      "modifiedAt": "2026-12-20T12:17:11.000Z",
+      "scenes": [
+        "矩阵",
+        "深塔"
+      ],
+      "difficulty": "低容错",
+      "assetName": "JingRan_Mortefi_Shorekeeper_1.0.0_4a5b06a3.zip",
+      "downloadCount": 0
+    }
+  ]
+}
