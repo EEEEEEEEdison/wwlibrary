@@ -6,7 +6,7 @@
     "Rover",
     "Zani"
   ],
-  "totalCodes": 2,
+  "totalCodes": 3,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Phoebe_Rover_Zani.json",
   "codes": [
     {
@@ -34,7 +34,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Phoebe_Rover_Zani_1.0.0_8314f152.zip",
-      "downloadCount": 0
+      "downloadCount": 26
     },
     {
       "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
@@ -61,6 +61,32 @@
       ],
       "difficulty": "低容错",
       "assetName": "Phoebe_Rover_Zani_-_4_3_1.1.1_01f53e02.zip",
+      "downloadCount": 31
+    },
+    {
+      "filename": "Phoebe_Rover_Zani_-_4终夜3终夜循环_北燕晨曦_1.1.2.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Phoebe_Rover_Zani_1.1.2_c1962af9.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Phoebe_Rover_Zani_1.1.2_c1962af9.zip",
+      "name": "Phoebe_Rover_Zani_-_4终夜3终夜循环",
+      "description": "【场景】矩阵、深塔\n【难度】低容错\n\n【说明】\n【使用说明】\n场景：矩阵/深塔\n样本：01赞妮 01菲比 61光主\n位置：1号位赞妮 2号位菲比 3号位光主\n共效：赞妮125 菲比125 光主125\n修改自芝士奶酪的1.1.1 ai修复了复读菲比战技的错误 并在本机1080p下复现成功 推荐只打宝箱怪\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/4\n原作者推荐只打宝箱怪，因此整理时保守归为低容错；保留原版芝士奶酪1.1.1，两个作者条目独立。\n",
+      "author": "北燕晨曦",
+      "version": "1.1.2",
+      "team": "Phoebe, Rover, Zani",
+      "members": [
+        "Phoebe",
+        "Rover",
+        "Zani"
+      ],
+      "size": 97428,
+      "sizeFormatted": "95.14 KB",
+      "timestamp": 1797769164,
+      "modifiedAt": "2026-12-20T12:19:24.000Z",
+      "scenes": [
+        "矩阵",
+        "深塔"
+      ],
+      "difficulty": "低容错",
+      "assetName": "Phoebe_Rover_Zani_1.1.2_c1962af9.zip",
       "downloadCount": 0
     }
   ]
