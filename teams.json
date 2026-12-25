@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 57,
-  "totalCodes": 86,
+  "totalTeams": 58,
+  "totalCodes": 87,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3063,6 +3063,44 @@
           ],
           "difficulty": "低容错",
           "assetName": "Hiyuki_Jianxin_Suisui_2.4.10_304ca2b0.zip",
+          "downloadCount": 0
+        }
+      ]
+    },
+    {
+      "team": "Danjin, Rover, Shorekeeper",
+      "slug": "Danjin_Rover_Shorekeeper",
+      "members": [
+        "Danjin",
+        "Rover",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Danjin_Rover_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "Danjin_Rover_Shorekeeper_Link_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Danjin_Rover_Shorekeeper_1.0.0_7da00c7f.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Danjin_Rover_Shorekeeper_1.0.0_7da00c7f.zip",
+          "name": "Danjin_Rover_Shorekeeper",
+          "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n#  排轴使用说明\n#改编自B站Orange_Sun的排轴，感谢大佬分享！BV14bHE6QEP7\n#这个轴矩阵特化，我自己测试能在矩阵做到暗主6R，带千古也能5K分\n#必须打宝箱!否则极其容易出现协奏或共鸣能量不够的问题\n#推荐暗主共鸣效率140以上，丹瑾共效125以上，守岸人240以上（算千古提供的共效，不算守岸组队提供的额外共效）\n#配队顺序必须是1号位丹2号位暗3号位守！\n#启动轴里丹瑾如因怪物乱跑导致协奏条不够，可尝试在切丹瑾前手动连按E技能补协奏\n#循环轴 步9守岸人【变奏】：变奏洞悉→ 暗主(2)可能因变奏动画导致未能成功切换为暗主，此情况需手动按“2”切到暗主普攻进入步10 暗主：普攻 → 丹瑾(1)\n#无法完美复刻原视频排轴，进行了简化\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/1\n作者明确限定矩阵宝箱怪，且可能需要手动恢复，整理时归为低容错；保留 Orange_Sun 排轴改编署名及参考视频。\n",
+          "author": "Link",
+          "version": "1.0.0",
+          "team": "Danjin, Rover, Shorekeeper",
+          "members": [
+            "Danjin",
+            "Rover",
+            "Shorekeeper"
+          ],
+          "size": 15118,
+          "sizeFormatted": "14.76 KB",
+          "timestamp": 1798201972,
+          "modifiedAt": "2026-12-25T12:32:52.000Z",
+          "scenes": [
+            "矩阵"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Danjin_Rover_Shorekeeper_1.0.0_7da00c7f.zip",
           "downloadCount": 0
         }
       ]
