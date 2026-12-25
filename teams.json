@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 58,
-  "totalCodes": 87,
+  "totalTeams": 59,
+  "totalCodes": 88,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3101,6 +3101,45 @@
           ],
           "difficulty": "低容错",
           "assetName": "Danjin_Rover_Shorekeeper_1.0.0_7da00c7f.zip",
+          "downloadCount": 0
+        }
+      ]
+    },
+    {
+      "team": "Jinhsi, Verina, Yuanwu",
+      "slug": "Jinhsi_Verina_Yuanwu",
+      "members": [
+        "Jinhsi",
+        "Verina",
+        "Yuanwu"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Jinhsi_Verina_Yuanwu.json",
+      "codes": [
+        {
+          "filename": "Jinhsi_Verina_Yuanwu_日不够帝国_1.0.7.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Jinhsi_Verina_Yuanwu_1.0.7_609a5e89.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Jinhsi_Verina_Yuanwu_1.0.7_609a5e89.zip",
+          "name": "Jinhsi_Verina_Yuanwu",
+          "description": "【场景】矩阵、深塔\n【难度】低容错\n\n【说明】\n今武门（今汐/维里奈/渊武）轴\n场景：矩阵/深塔\n样本：11今汐 50维里奈 60渊武\n位置：不限\n共效：今汐120 维里奈261 渊武126\n武器：维里奈 奇幻变奏 2精\n奶套维里奈+高天套渊武\n启动轴：今汐A到E技能高亮解锁后E→切渊武EQ→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\n循环轴：维里奈Intro→切渊武E→切今汐A到E技能高亮解锁后E→切维里奈E→切今汐E→切维里奈跳A到协奏值满→切今汐R+龙喷→切维里奈→切渊武EQ→切今汐A到E技能高亮解锁后E→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\nv1.0.5：①今汐 R 每次龙喷【前】和【后】都查一遍解锁没，亮了就放；R 亮不亮改读 box_liberation 白色占比≥0.12（避免 CD 倒计时数字被当成亮）\n②连 A 连贯：普攻点击间隔 0.20→0.10；E 图标阈值 0.85→0.90（CD 数字不再误认成逐天取月）；凌霄第4段判据在图标认不出时不再 0.8 秒就放弃\nv1.0.4：今汐 R 每次龙喷前有解锁就放；处决按实机修正（按 F 后是破弱，HUD 不隐藏，等满 1.6s 再切）\nv1.0.3：切人前看处决（F/谐度破坏）；v1.0.2：按文字轴对齐（启动轴维里奈也跳A到协奏值满）；v1.0.1：修 E 在 CD 时站街发呆\n提醒：画面 16:9、默认键位、HUD 不缩放；实机出问题先按 F8 再关自动战斗\n备注：编队随意，代码按角色切人\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/5\n原作者未标注容错等级；因缺少足以证明高容错的实测结果，整理时按必填字段保守归为低容错，非实测结论。\n",
+          "author": "日不够帝国",
+          "version": "1.0.7",
+          "team": "Jinhsi, Verina, Yuanwu",
+          "members": [
+            "Jinhsi",
+            "Verina",
+            "Yuanwu"
+          ],
+          "size": 44500,
+          "sizeFormatted": "43.46 KB",
+          "timestamp": 1798202057,
+          "modifiedAt": "2026-12-25T12:34:17.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Jinhsi_Verina_Yuanwu_1.0.7_609a5e89.zip",
           "downloadCount": 0
         }
       ]
