@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 59,
-  "totalCodes": 88,
+  "totalTeams": 60,
+  "totalCodes": 89,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3141,6 +3141,45 @@
           "difficulty": "低容错",
           "assetName": "Jinhsi_Verina_Yuanwu_1.0.7_609a5e89.zip",
           "downloadCount": 3
+        }
+      ]
+    },
+    {
+      "team": "Chisa, Hiyuki, Suisui",
+      "slug": "Chisa_Hiyuki_Suisui",
+      "members": [
+        "Chisa",
+        "Hiyuki",
+        "Suisui"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Chisa_Hiyuki_Suisui.json",
+      "codes": [
+        {
+          "filename": "Chisa_Hiyuki_Suisui_尺素_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Hiyuki_Suisui_1.0.0_c8cca894.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Hiyuki_Suisui_1.0.0_c8cca894.zip",
+          "name": "Chisa_Hiyuki_Suisui",
+          "description": "【场景】矩阵、深塔\n【难度】低容错\n\n【说明】\n绯千穗平均4r16居轴，5r20居最理想也最难实现，通常应该是4r16居或者4r12居，共效实测绯雪134，千咲149，穗穗265，实际上绯雪大概120就够了，千咲130左右\n场景：矩阵/深塔/海墟\n样本：00穗穗 00千咲 01绯雪\n位置：1号位穗穗 2号位千咲 3号位绯雪\n共效：穗穗265 千咲140 绯雪130\n武器：穗穗 奇幻变奏 1精\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/8\n作者称海墟但未明确上/下半，仅将矩阵、深塔作为受控标签；保留原泛称。作者未指定容错等级，因未提供足以确认高容错的测试结果，整理时保守归为低容错，非实测结论。\n",
+          "author": "尺素",
+          "version": "1.0.0",
+          "team": "Chisa, Hiyuki, Suisui",
+          "members": [
+            "Chisa",
+            "Hiyuki",
+            "Suisui"
+          ],
+          "size": 43054,
+          "sizeFormatted": "42.04 KB",
+          "timestamp": 1798333915,
+          "modifiedAt": "2026-12-27T01:11:55.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Chisa_Hiyuki_Suisui_1.0.0_c8cca894.zip",
+          "downloadCount": 0
         }
       ]
     }
