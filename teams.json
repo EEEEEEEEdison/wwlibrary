@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 60,
-  "totalCodes": 90,
+  "totalTeams": 61,
+  "totalCodes": 91,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3208,6 +3208,46 @@
           "difficulty": "低容错",
           "assetName": "Chisa_Hiyuki_Suisui_1.0.0_c8cca894.zip",
           "downloadCount": 1
+        }
+      ]
+    },
+    {
+      "team": "Lily, Qiuyuan, Sigrika",
+      "slug": "Lily_Qiuyuan_Sigrika",
+      "members": [
+        "Lily",
+        "Qiuyuan",
+        "Sigrika"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Lily_Qiuyuan_Sigrika.json",
+      "codes": [
+        {
+          "filename": "Lily_Qiuyuan_Sigrika_尺素_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Lily_Qiuyuan_Sigrika_1.0.0_58a1da99.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Lily_Qiuyuan_Sigrika_1.0.0_58a1da99.zip",
+          "name": "Lily_Qiuyuan_Sigrika",
+          "description": "【场景】矩阵、深塔、刷4c\n【难度】低容错\n\n【说明】\n原作者样本为莉莉精3奇幻变奏；精1未实测，搬运方未独立实测。\n西仇莉5日灵轮椅轴\n场景：矩阵/深塔/刷4C\n样本：00莉莉 00仇远 01西格莉卡\n位置：不限\n共效：莉莉250 仇远130 西格莉卡140\n武器：莉莉 奇幻变奏 3精\n共效要求西格莉卡140左右，仇远125以上，莉莉250左右，莉莉拿精1奇幻变奏也能大概？还没测试，不过应该差不多\n\n【来源及分类说明】\n原始投稿：https://github.com/wk321425/coco-ww-char-code/pull/9\n原作者未明确标注容错等级；精1未测试，整理时保守归为低容错，非实测结论。\n",
+          "author": "尺素",
+          "version": "1.0.0",
+          "team": "Lily, Qiuyuan, Sigrika",
+          "members": [
+            "Lily",
+            "Qiuyuan",
+            "Sigrika"
+          ],
+          "size": 43926,
+          "sizeFormatted": "42.90 KB",
+          "timestamp": 1798449625,
+          "modifiedAt": "2026-12-28T09:20:25.000Z",
+          "scenes": [
+            "矩阵",
+            "深塔",
+            "刷4c"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Lily_Qiuyuan_Sigrika_1.0.0_58a1da99.zip",
+          "downloadCount": 0
         }
       ]
     }
