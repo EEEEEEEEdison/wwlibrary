@@ -6,7 +6,7 @@
     "Mornye",
     "Phrolova"
   ],
-  "totalCodes": 1,
+  "totalCodes": 2,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Cantarella_Mornye_Phrolova.json",
   "codes": [
     {
@@ -34,6 +34,31 @@
       ],
       "difficulty": "椰果",
       "assetName": "Cantarella_Mornye_Phrolova_1.1.1_0fbac0b0.zip",
+      "downloadCount": 25
+    },
+    {
+      "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
+      "name": "Cantarella_Mornye_Phrolova",
+      "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n弗坎莫海墟上半轮切轴。由莫宁在场起手（推荐编队一号位莫宁），开启使用共鸣解放。启动按莫宁 A → 弗洛洛 A/闪/强化 A → 坎特蕾拉 E/Q → 弗洛洛攒音符、Q、强化重击、R；首次变奏且前两格识别到双音符时，在启动 Z 前额外打一套强化普攻。后续按弗→莫→坎循环；莫宁 R 不亮时可普攻补能，坎先强化 E 时等动作结束再补 R，循环坎满协奏才切弗，不自动按 F。实机分数是样本，不是保底；不同配装、怪物与 HUD 识别会影响表现。\n\n【可调参数】集中在 Phrolova.py 第 16 行起。除帧数换算外均为秒；CAP 是最长等待，不是固定停顿。建议每次只改一项、保存并重载队伍代码。\n\n莫宁开场与补能\n- UPPER_OPEN_A_DERIVE = 0.40：起手单次 A 后给动作留出的窗口，再切弗。\n- UPPER_FIRST_HUD_CAP = 1.0：首发 A 前等待队伍 HUD 的上限。\n- MOR_R_FILL_CAP = 6.0：该开 R 而没亮时普攻补能的上限；超时按原流程 Q 切坎。\n\n弗洛洛开场 A→闪→A→坎\n- UPPER_PHRO_INTRO_TO_A = 1.30：变奏登场至开始点 A。\n- UPPER_PHRO_A_BEFORE_DODGE_INTERVAL = 0.06：闪前连点 A 的间隔。\n- UPPER_PHRO_A_BEFORE_DODGE_CAP = 4.00：闪前等待强化提示的上限。\n- UPPER_PHRO_A_TO_DODGE = 0.10：强化提示确认后停点到闪避的间隔。\n- UPPER_PHRO_DODGE_TO_A = 0.00：闪避发键到恢复点 A 的间隔。\n- UPPER_PHRO_DODGE_DARK_GUARD = 0.35：闪后最早允许把粉环熄灭认成强化 A 出手的时间。\n- UPPER_PHRO_A_AFTER_DODGE_INTERVAL = 0.06：闪后连点 A 的间隔。\n- UPPER_PHRO_A_AFTER_DODGE_CAP = 3.00：闪后等待强化 A 出手的上限。\n- UPPER_PHRO_ENHANCED_A_TO_CAN = 0.00：确认强化 A 出手到发切坎键的间隔。\n\n坎特蕾拉 E、Q、R 与协奏\n- UPPER_CAN_INTRO_TO_E = 0.60：变奏登场到开始准备 E；启动、循环共用，实际首键还含 HUD 预读。\n- UPPER_CAN_START_E_TO_Q = 0.2：仅启动轮，首发 E 键至首发 Q 键的目标间隔；E 重发不重置，确认较晚则 Q 顺延。\n- UPPER_CAN_E_EARLY_CAP = 1.50：提早尝试 E 后，确认技能出手的上限。\n- UPPER_CAN_EE_TO_R_CHECK = 0.40：强化 E 粉环确认到检查 R 的间隔；R 不可用就先打强化 E。\n- UPPER_CAN_EE_FINISH_BEFORE_R = 74 / 60：先打强化 E 时，确认出手后按至少 74 帧（约 1.23 秒）等待动作结束，再尝试补 R；低于该值不生效。\n- UPPER_CAN_LATE_R_READY_CAP = 0.60：强化 E 动作结束后，等待补 R 就绪的上限。\n- CAN_RING_AFTER_R_CAP = 0.4：先放 R 时，HUD 恢复后复查强化 E 粉环的上限。\n- UPPER_CAN_FINAL_CON_CAP = 1.00：原补协奏流程之后，切回弗前复核满协奏的上限。\n",
+      "author": "笑嘻Biss",
+      "version": "1.0.0",
+      "team": "Cantarella, Mornye, Phrolova",
+      "members": [
+        "Cantarella",
+        "Mornye",
+        "Phrolova"
+      ],
+      "size": 101836,
+      "sizeFormatted": "99.45 KB",
+      "timestamp": 1796221413,
+      "modifiedAt": "2026-12-02T14:23:33.000Z",
+      "scenes": [
+        "海墟上半"
+      ],
+      "difficulty": "高容错",
+      "assetName": "Cantarella_Mornye_Phrolova_1.0.0_5771bef2.zip",
       "downloadCount": 0
     }
   ]

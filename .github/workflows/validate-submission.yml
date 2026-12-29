@@ -29,8 +29,12 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          ROLE_MAINTENANCE: ${{ github.event_name == 'pull_request' && github.event.pull_request.user.login == github.repository_owner && github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.event.pull_request.head.ref, 'maintenance/roles-') }}
         run: |
-          if [ -n "$BASE_SHA" ] && [ -n "$HEAD_SHA" ]; then
+          if [ "$ROLE_MAINTENANCE" = "true" ]; then
+            python .github/scripts/validate_role_maintenance.py --base "$BASE_SHA" --head "$HEAD_SHA"
+            python .github/scripts/validate_submission.py --all
+          elif [ -n "$BASE_SHA" ] && [ -n "$HEAD_SHA" ]; then
             python .github/scripts/validate_submission.py --base "$BASE_SHA" --head "$HEAD_SHA"
           else
             python .github/scripts/validate_submission.py --all
