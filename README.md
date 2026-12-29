@@ -127,23 +127,29 @@
 
 | 中文 | 英文 | 中文 | 英文 | 中文 | 英文 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 爱弥斯 | `Aemeath` | 奥古斯塔 | `Augusta` | 白芷 | `Baizhi` |
-| 布兰特 | `Brant` | 卜灵 | `Buling` | 卡卡罗 | `Calcharo` |
-| 椿 | `Camellya` | 坎特蕾拉 | `Cantarella` | 珂莱塔 | `Carlotta` |
-| 卡提希娅 | `Cartethyia` | 长离 | `Changli` | 千咲 | `Chisa` |
-| 炽霞 | `Chixia` | 夏空 | `Ciaccona` | 达妮娅 | `Denia` |
-| 嘉贝莉娜 | `Galbrena` | 绯雪 | `Hiyuki` | 心 | `Hsin` |
-| 尤诺 | `Iuno` | 景燃 | `JingRan` | 今汐 | `Jinhsi` |
-| 忌炎 | `Jiyan` | 莉莉 | `Lily` | 洛瑟菈 | `Lucilla` |
-| 露西 | `Lucy` | 露帕 | `Lupa` | 琳奈 | `Lynae` |
-| 莫宁 | `Mornye` | 莫特斐 | `Mortefi` | 菲比 | `Phoebe` |
-| 弗洛洛 | `Phrolova` | 清宵 | `Qingxiao` | 仇远 | `Qiuyuan` |
-| 丽贝卡 | `Rebecca` | 漂泊者（主角） | `Rover` | 散华 | `Sanhua` |
+| 秋水 | `Aalto` | 爱弥斯 | `Aemeath` | 安娜 | `Anna` |
+| 奥古斯塔 | `Augusta` | 白芷 | `Baizhi` | 布兰特 | `Brant` |
+| 卜灵 | `Buling` | 卡卡罗 | `Calcharo` | 椿 | `Camellya` |
+| 坎特蕾拉 | `Cantarella` | 珂莱塔 | `Carlotta` | 卡提希娅 | `Cartethyia` |
+| 长离 | `Changli` | 千咲 | `Chisa` | 炽霞 | `Chixia` |
+| 夏空 | `Ciaccona` | 丹瑾 | `Danjin` | 达妮娅 | `Denia` |
+| 安可 | `Encore` | 嘉贝莉娜 | `Galbrena` | 绯雪 | `Hiyuki` |
+| 心 | `Hsin` | 尤诺 | `Iuno` | 鉴心 | `Jianxin` |
+| 景燃 | `JingRan` | 今汐 | `Jinhsi` | 忌炎 | `Jiyan` |
+| 莉莉 | `Lily` | 凌阳 | `Lingyang` | 洛瑟菈 | `Lucilla` |
+| 露西 | `Lucy` | 陆·赫斯 | `Luhesi` | 灯灯 | `Lumi` |
+| 露帕 | `Lupa` | 琳奈 | `Lynae` | 莫宁 | `Mornye` |
+| 莫特斐 | `Mortefi` | 菲比 | `Phoebe` | 弗洛洛 | `Phrolova` |
+| 清宵 | `Qingxiao` | 仇远 | `Qiuyuan` | 丽贝卡 | `Rebecca` |
+| 洛可可 | `Roccia` | 漂泊者 | `Rover` | 散华 | `Sanhua` |
 | 守岸人 | `Shorekeeper` | 西格莉卡 | `Sigrika` | 穗穗 | `Suisui` |
-| 锁冥 | `Suoming` | 维里奈 | `Verina` | 秧秧·玄翎 | `Yangyang: Xuanling` |
-| 釉瑚 | `Youhu` | 赞妮 | `Zani` | 折枝 | `Zhezhi` |
+| 锁冥 | `Suoming` | 桃祈 | `Taoqi` | 维里奈 | `Verina` |
+| 相里要 | `Xiangliyao` | 秧秧 | `Yangyang` | 秧秧·玄翎 | `Yangyang: Xuanling` |
+| 吟霖 | `Yinlin` | 釉瑚 | `Youhu` | 渊武 | `Yuanwu` |
+| 赞妮 | `Zani` | 折枝 | `Zhezhi` |  |  |
 
-> ⚠️ `Yangyang: Xuanling` 是**一个**角色（秧秧·玄翎），数组里必须写成一项，不要拆成 `Yangyang` 和 `Xuanling`。
+> ⚠️ `Yangyang: Xuanling` 是**一个**角色（秧秧·玄翎），数组里必须写成一项，不能拆成两项；普通秧秧则独立使用 `Yangyang`。
+> 角色基线：[OK-WW v4.0.1 CharFactory](https://github.com/ok-oldking/ok-wuthering-waves/blob/v4.0.1/src/char/CharFactory.py)，59 个已注册角色。保留本工坊既有标准名称及 Slug：上游 `Douling` → `Buling`、`Linnai` → `Lynae`、`ShoreKeeper` → `Shorekeeper`、`Xigelika` → `Sigrika`、`YangYangSp` → `Yangyang: Xuanling`。
 > 完整白名单（含校验枚举）见 [`.github/submission-schema.json`](.github/submission-schema.json)。新角色上线时先开 Issue 由维护者加入白名单，不要自己在 PR 里改 schema。
 
 ---

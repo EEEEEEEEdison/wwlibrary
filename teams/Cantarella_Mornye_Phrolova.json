@@ -6,7 +6,7 @@
     "Mornye",
     "Phrolova"
   ],
-  "totalCodes": 1,
+  "totalCodes": 2,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Cantarella_Mornye_Phrolova.json",
   "codes": [
     {
@@ -34,7 +34,33 @@
       ],
       "difficulty": "椰果",
       "assetName": "Cantarella_Mornye_Phrolova_1.1.1_0fbac0b0.zip",
-      "downloadCount": 0
+      "downloadCount": 43
+    },
+    {
+      "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.5.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.5_3154dc09.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.5_3154dc09.zip",
+      "name": "Cantarella_Mornye_Phrolova",
+      "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n弗坎莫海墟上半轮切轴。站位不限，由莫宁在场起手，开启共鸣解放。启动为莫宁 A → 弗洛洛 A、闪避、强化 A → 坎特蕾拉 E、Q → 弗洛洛攒音符、Q、强化重击、R，之后按弗→莫→坎循环。\n\n【v1.0.5 更新】\n坎特蕾拉普通 E 确认后立即长按普攻。莫宁和坎特蕾拉读到本次 Q 进入冷却后优先切人，坎特蕾拉切弗洛洛前确认满协奏。坎特蕾拉大招演出结束后，确认新冷却和粉圈即可接强化 E。莫宁确认空中强化重击后留 1.30 秒出伤再接 R，重击始终未确认则保留 R 并继续交场。\n\n【配置样本】\n21 弗洛洛、00 坎特蕾拉、00 莫宁。坎特蕾拉共鸣效率 138%，莫宁共鸣效率 260%，莫宁使用精 5 四星协奏武器。\n0 链弗洛洛理论上也可用，但暂未测试。\n",
+      "author": "笑嘻Biss",
+      "version": "1.0.5",
+      "team": "Cantarella, Mornye, Phrolova",
+      "members": [
+        "Cantarella",
+        "Mornye",
+        "Phrolova"
+      ],
+      "size": 101291,
+      "sizeFormatted": "98.92 KB",
+      "timestamp": 1798556798,
+      "modifiedAt": "2026-12-29T15:06:38.000Z",
+      "scenes": [
+        "海墟上半"
+      ],
+      "difficulty": "高容错",
+      "assetName": "Cantarella_Mornye_Phrolova_1.0.5_3154dc09.zip",
+      "downloadCount": 25,
+      "downloadCountOffset": 25
     }
   ]
 }

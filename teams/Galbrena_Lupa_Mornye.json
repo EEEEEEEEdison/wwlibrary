@@ -10,31 +10,32 @@
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Galbrena_Lupa_Mornye.json",
   "codes": [
     {
-      "filename": "Galbrena_Lupa_Mornye_楽山_1.0.0.zip",
-      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
-      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
+      "filename": "Galbrena_Lupa_Mornye_楽山_1.1.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
       "name": "Galbrena_Lupa_Mornye",
-      "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n嘉露莫轮椅轴\n样本：01嘉贝01露帕11莫宁\n共效：嘉贝120 露帕125 莫宁260\n位置：一号位嘉贝 二号位露帕 三号位莫宁\n实机已跑通 复现难度低 增加了诸多嘉贝与露帕的流程保底\n建议在关闭游戏内插帧开关与开启120帧 确保游戏帧率至少大于60（可以开启N卡插帧） 关闭显示器的HDR 分辨率最好为2K/1K\n",
+      "description": "【场景】矩阵、深塔、海墟下半\n【难度】椰果\n\n【说明】\n嘉露莫（嘉贝莉娜/露帕/莫宁）25 秒轮椅轴，持宏：嘉贝。照长风ei「嘉露宁 25s 循环轴」视频做的，实机已跑通。\n配置：嘉贝 0 链 / 露帕 0 链 / 莫宁 1 链，共鸣效率 嘉 120 / 露 125 / 莫 240 以上，声骸 蚀脊龙 / 荣耀狮像 / 炉芯机骸。切人按角色不按编队，编队顺序随意；16:9，2K / 1080p 已验，默认键位（右键闪避、F 处决）。\n启动轴：嘉贝 按住重击到第三段 -> 莫宁 地面普攻到静质量能满-按住升空-R，E-按住普攻到协奏满，Q -> 露帕(变奏) R-普攻破敌升空-Q-空中 A 到焰袭-落地 A -> 嘉贝 重击到第三段 -> 露帕 强化E -> 嘉贝(变奏) Q-A-处决-强化E-R-恶魔连段（两次出脚后闪避）-3 段重击 -> 变奏莫宁\n循环轴：莫宁(变奏) R，E-按住普攻到协奏满，Q -> 后面同启动轴\n保底：\n· 莫宁静质量能 / 相对动能 / 观测模式都读屏判；按住出炮被怪打断就松开重按一次\n· 露帕破敌看狼焰条清空；两个狼魂看 E 图标，被打断没出锐爪就长按重击补狼魂；变奏进场 R 能量不够就点普攻攒满再放\n· 嘉贝变奏入场等入场动作过完再出手；强化E 图标不亮不按（防按成普通E），按完外圈没灭再补；处决只认怪身上的 F 提示，boss 能处决时等入场镜头转回来再按\n· R / E / Q 被怪打断没放出去、图标还亮着就等 HUD 回来补按\n· 协奏环 0.99 哨兵但面积已满的当满；交棒前协奏不满先补\n· 开关一次自动战斗就从启动轴重来\nv1.1.0：HUD 隐藏时跳过协奏读数。WWisnotOK 使用框架协奏弧度与满环判定，旧版 OKWW 可沿用已标定面积判据。\n",
       "author": "楽山",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "team": "Galbrena, Lupa, Mornye",
       "members": [
         "Galbrena",
         "Lupa",
         "Mornye"
       ],
-      "size": 33877,
-      "sizeFormatted": "33.08 KB",
-      "timestamp": 1792197782,
-      "modifiedAt": "2026-10-17T00:43:02.000Z",
+      "size": 52347,
+      "sizeFormatted": "51.12 KB",
+      "timestamp": 1797005279,
+      "modifiedAt": "2026-12-11T16:07:59.000Z",
       "scenes": [
         "矩阵",
         "深塔",
         "海墟下半"
       ],
       "difficulty": "椰果",
-      "assetName": "Galbrena_Lupa_Mornye_1.0.0_df2e90cf.zip",
-      "downloadCount": 0
+      "assetName": "Galbrena_Lupa_Mornye_1.1.0_60482ce1.zip",
+      "downloadCount": 21,
+      "downloadCountOffset": 21
     }
   ]
 }
