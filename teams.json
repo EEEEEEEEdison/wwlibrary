@@ -1687,29 +1687,30 @@
           "downloadCountOffset": 32
         },
         {
-          "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
-          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
-          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
+          "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.7_a2a39dbb.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hiyuki_Lucilla_Suisui_1.0.7_a2a39dbb.zip",
           "name": "绯洛穗_0链海墟上半轮切轴",
-          "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n绯洛穗海墟上半轮切轴：穗穗起手，快切后由绯雪接爆发。启动间隔可在绯雪主控代码开头调整。\n为应对海墟换波和受击，加入绯雪满寒意判定、空中二段 E 受打断时的限次重试、R2 前锁敌，以及穗穗开完大且满协奏才切洛瑟菈。遇到石头人等高干扰敌人，仍有较大概率断轴；建议重开或在干扰较少的关卡使用。\n",
+          "description": "【场景】海墟上半\n【难度】高容错\n\n【说明】\n原作者记录：2500+ 为旧版 1.0.5 的实测成绩；1.0.7 完整实机结果待补。\n0链绯洛穗海墟上半轮切轴。穗穗起手，洛瑟菈快切后由绯雪开一段大，接三居合和二段大，再切回穗穗。启动间隔可在绯雪主控代码开头调整。\n1.0.7 加入绯雪一段大补救：每批以 0.05 秒为目标间隔连点 20 次 R，发完再识别演出。首批未出时，在同一个 6 秒窗口内长按左键约 0.2 秒，松手立即补发；仍未出则重复。\n实际站位：1号位穗穗、2号位洛瑟菈、3号位绯雪。附件样本：00 穗穗（守岸人专武 1 精、共效 260%）、00 洛瑟菈（常驻武器 1 精）、01 绯雪（共效 125%）。石头人等高干扰敌人仍可能打断轮切。\n",
           "author": "笑嘻Biss",
-          "version": "1.0.5",
+          "version": "1.0.7",
           "team": "Hiyuki, Lucilla, Suisui",
           "members": [
             "Hiyuki",
             "Lucilla",
             "Suisui"
           ],
-          "size": 52415,
-          "sizeFormatted": "51.19 KB",
-          "timestamp": 1796221665,
-          "modifiedAt": "2026-12-02T14:27:45.000Z",
+          "size": 52587,
+          "sizeFormatted": "51.35 KB",
+          "timestamp": 1798556954,
+          "modifiedAt": "2026-12-29T15:09:14.000Z",
           "scenes": [
             "海墟上半"
           ],
           "difficulty": "高容错",
-          "assetName": "Hiyuki_Lucilla_Suisui_1.0.5_4a0e7066.zip",
-          "downloadCount": 23
+          "assetName": "Hiyuki_Lucilla_Suisui_1.0.7_a2a39dbb.zip",
+          "downloadCount": 26,
+          "downloadCountOffset": 26
         },
         {
           "filename": "緋洛穗_奉眠_1.0.1.zip",
