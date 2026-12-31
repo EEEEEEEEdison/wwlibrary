@@ -6,7 +6,7 @@
     "Mornye",
     "Phrolova"
   ],
-  "totalCodes": 2,
+  "totalCodes": 3,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Cantarella_Mornye_Phrolova.json",
   "codes": [
     {
@@ -34,7 +34,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Cantarella_Mornye_Phrolova_1.1.1_0fbac0b0.zip",
-      "downloadCount": 43
+      "downloadCount": 47
     },
     {
       "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.5.zip",
@@ -59,8 +59,33 @@
       ],
       "difficulty": "高容错",
       "assetName": "Cantarella_Mornye_Phrolova_1.0.5_3154dc09.zip",
-      "downloadCount": 25,
+      "downloadCount": 26,
       "downloadCountOffset": 25
+    },
+    {
+      "filename": "弗坎莫·海墟（仅限上半）_KitsuneX07_1.0.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_7f5d3a92.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Cantarella_Mornye_Phrolova_1.0.0_7f5d3a92.zip",
+      "name": "弗坎莫·海墟（仅限上半）",
+      "description": "【场景】海墟上半\n【难度】低容错\n\n【说明】\n原作者/投稿者记录，搬运方未独立实测。原作者未明确容错等级，低容错为整理时保守分类。\n原作者12/21海墟紫色信物顶抗测试6600+；弗洛洛6链、坎特蕾拉1链、莫宁1链精5协奏武器，固定位置1/2/3。共效100/130/260为参考；弗洛洛至少2链为作者要求，不是实测样本。\n\n仅限海墟上半。从第二次一日谱起，定音后立即切莫宁开大停表，争取跨波清怪。\n场景：海墟\n样本：60弗洛洛 10坎特蕾拉 10莫宁\n位置：1号位弗洛洛 2号位坎特蕾拉 3号位莫宁\n共效：弗洛洛100 坎特蕾拉130 莫宁260\n按卡片站位，弗洛洛首发。开启共鸣解放，开场需全队满协奏。\n弗洛洛至少 2 链，坎、莫不限链。请在角色库填好莫宁链数，零链时跳过首轮重击。\n三人武器不限，莫宁实测使用五精协奏武器。卡片链数为实测配置，共鸣效率为参考值。\n主声骸依次为梦魇赫卡忒（冷却 25 秒）、罗蕾莱、炉芯机骸。\n参考水月妃宫连月 BV1diNFzxEow P1、楽山的弗坎莫 v1.1.1 和锁散维的头像白圈判定。\n2026-12-21海墟紫色信物顶抗测试6600+分，弗洛洛有点穿不动暗抗3C，基本认为是本轴在测试练度下限分，仍能轻松打满。\n\n来源：[上游 PR #20](https://github.com/wk321425/coco-ww-char-code/pull/20)\n",
+      "author": "KitsuneX07",
+      "version": "1.0.0",
+      "team": "Cantarella, Mornye, Phrolova",
+      "members": [
+        "Cantarella",
+        "Mornye",
+        "Phrolova"
+      ],
+      "size": 33006,
+      "sizeFormatted": "32.23 KB",
+      "timestamp": 1798728215,
+      "modifiedAt": "2026-12-31T14:43:35.000Z",
+      "scenes": [
+        "海墟上半"
+      ],
+      "difficulty": "低容错",
+      "assetName": "Cantarella_Mornye_Phrolova_1.0.0_7f5d3a92.zip",
+      "downloadCount": 0
     }
   ]
 }
