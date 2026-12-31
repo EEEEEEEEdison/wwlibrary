@@ -6,7 +6,7 @@
     "Chisa",
     "Denia"
   ],
-  "totalCodes": 4,
+  "totalCodes": 5,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Aemeath_Chisa_Denia.json",
   "codes": [
     {
@@ -34,7 +34,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Aemeath_Chisa_Denia_1.0.0_552dfd89.zip",
-      "downloadCount": 54
+      "downloadCount": 56
     },
     {
       "filename": "Aemeath_Chisa_Denia_楽山_1.0.0.zip",
@@ -61,7 +61,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Aemeath_Chisa_Denia_1.0.0_cff9805d.zip",
-      "downloadCount": 39
+      "downloadCount": 41
     },
     {
       "filename": "Aemeath_Chisa_Denia_楽山_1.0.1.zip",
@@ -88,7 +88,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Aemeath_Chisa_Denia_1.0.1_be48a995.zip",
-      "downloadCount": 42
+      "downloadCount": 44
     },
     {
       "filename": "Aemeath_Chisa_Denia_楽山&Rosa-panda_1.0.1.zip",
@@ -114,6 +114,31 @@
       ],
       "difficulty": "低容错",
       "assetName": "Aemeath_Chisa_Denia_1.0.1_901a7ea0.zip",
+      "downloadCount": 1
+    },
+    {
+      "filename": "爱达千聚爆25S轮椅轴_来生茜_1.0.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Chisa_Denia_1.0.0_62e90705.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Aemeath_Chisa_Denia_1.0.0_62e90705.zip",
+      "name": "爱达千聚爆25S轮椅轴",
+      "description": "【场景】矩阵\n【难度】高容错\n\n【说明】\n原作者/投稿者记录，搬运方未独立实测。\n原作者实测爱弥斯6链119.2%、达妮娅0链166.4%、千咲0链120%；105/115/120为卡片参考值，非实测最低。固定爱弥斯1、达妮娅2、千咲3；搬运未独立实测。\n\n实测爱6 119.2%，达0 166.4%，千0 120%，共鸣链应该无影响。复现成功率极高，附加了转火保护不会空二段大招\n场景：矩阵\n样本：60爱弥斯 00达妮娅 00千咲\n位置：1号位爱弥斯 2号位达妮娅 3号位千咲\n共效：爱弥斯105 达妮娅115 千咲120\n\n来源：[上游 PR #21](https://github.com/wk321425/coco-ww-char-code/pull/21)\n",
+      "author": "来生茜",
+      "version": "1.0.0",
+      "team": "Aemeath, Chisa, Denia",
+      "members": [
+        "Aemeath",
+        "Chisa",
+        "Denia"
+      ],
+      "size": 36240,
+      "sizeFormatted": "35.39 KB",
+      "timestamp": 1798728321,
+      "modifiedAt": "2026-12-31T14:45:21.000Z",
+      "scenes": [
+        "矩阵"
+      ],
+      "difficulty": "高容错",
+      "assetName": "Aemeath_Chisa_Denia_1.0.0_62e90705.zip",
       "downloadCount": 0
     }
   ]
