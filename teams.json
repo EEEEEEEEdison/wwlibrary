@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 63,
-  "totalCodes": 95,
+  "totalTeams": 64,
+  "totalCodes": 96,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3378,6 +3378,44 @@
           ],
           "difficulty": "低容错",
           "assetName": "Camellya_Sanhua_Shorekeeper_1.0.0_26e2b0d8.zip",
+          "downloadCount": 0
+        }
+      ]
+    },
+    {
+      "team": "Buling, Carlotta, Shorekeeper",
+      "slug": "Buling_Carlotta_Shorekeeper",
+      "members": [
+        "Buling",
+        "Carlotta",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Buling_Carlotta_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "珂卜守矩阵循环_来生茜_1.0.1.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Carlotta_Shorekeeper_1.0.1_e87df38f.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Buling_Carlotta_Shorekeeper_1.0.1_e87df38f.zip",
+          "name": "珂卜守矩阵循环",
+          "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n原作者/投稿者记录，搬运方未独立实测。原作者未明确容错等级，低容错为整理时保守分类。\n原作者矩阵同练度1万至1.3万分：珂莱塔6链128%、卜灵6链216%、守岸人1链258%，位置不限，具体实测武器未明确；搬运方未独立实测。\n\n实测同练度稳定1W-1.3W分 boss残血优先尝试普攻、处决收尾，保留大招\n场景：矩阵\n样本：60珂莱塔 60卜灵 10守岸人\n位置：不限\n共效：珂莱塔128 卜灵216 守岸人258\n\n来源：[上游 PR #18](https://github.com/wk321425/coco-ww-char-code/pull/18)\n",
+          "author": "来生茜",
+          "version": "1.0.1",
+          "team": "Buling, Carlotta, Shorekeeper",
+          "members": [
+            "Buling",
+            "Carlotta",
+            "Shorekeeper"
+          ],
+          "size": 46797,
+          "sizeFormatted": "45.70 KB",
+          "timestamp": 1798728117,
+          "modifiedAt": "2026-12-31T14:41:57.000Z",
+          "scenes": [
+            "矩阵"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Buling_Carlotta_Shorekeeper_1.0.1_e87df38f.zip",
           "downloadCount": 0
         }
       ]
