@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 61,
-  "totalCodes": 92,
+  "totalTeams": 62,
+  "totalCodes": 93,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3276,6 +3276,44 @@
           "difficulty": "低容错",
           "assetName": "Lily_Qiuyuan_Sigrika_1.0.0_58a1da99.zip",
           "downloadCount": 3
+        }
+      ]
+    },
+    {
+      "team": "Brant, Lupa, Shorekeeper",
+      "slug": "Brant_Lupa_Shorekeeper",
+      "members": [
+        "Brant",
+        "Lupa",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Brant_Lupa_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "船露守双锚_来生茜_1.0.2.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Brant_Lupa_Shorekeeper_1.0.2_08508213.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Brant_Lupa_Shorekeeper_1.0.2_08508213.zip",
+          "name": "船露守双锚",
+          "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n原作者/投稿者记录，搬运方未独立实测。原作者未明确容错等级，低容错为整理时保守分类。\n原作者实测矩阵1.3万分，露帕3链138、布兰特3链280、守岸人1链251，固定位置1/2/3，武器不限；搬运方未独立实测。\n\n矩阵实机已测，1.3W分\n场景：矩阵\n样本：30露帕 30布兰特 10守岸人\n位置：1号位露帕 2号位布兰特 3号位守岸人\n共效：露帕138 布兰特280 守岸人251\n武器要求：不限\n\n来源：[上游 PR #16](https://github.com/wk321425/coco-ww-char-code/pull/16)\n",
+          "author": "来生茜",
+          "version": "1.0.2",
+          "team": "Brant, Lupa, Shorekeeper",
+          "members": [
+            "Brant",
+            "Lupa",
+            "Shorekeeper"
+          ],
+          "size": 37945,
+          "sizeFormatted": "37.06 KB",
+          "timestamp": 1798727744,
+          "modifiedAt": "2026-12-31T14:35:44.000Z",
+          "scenes": [
+            "矩阵"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Brant_Lupa_Shorekeeper_1.0.2_08508213.zip",
+          "downloadCount": 0
         }
       ]
     }
