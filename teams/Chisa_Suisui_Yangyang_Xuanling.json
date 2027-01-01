@@ -6,7 +6,7 @@
     "Suisui",
     "Yangyang: Xuanling"
   ],
-  "totalCodes": 2,
+  "totalCodes": 3,
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Chisa_Suisui_Yangyang_Xuanling.json",
   "codes": [
     {
@@ -34,7 +34,7 @@
       ],
       "difficulty": "椰果",
       "assetName": "Chisa_Suisui_Yangyang_Xuanling_1.0.0_13b38d1f.zip",
-      "downloadCount": 22
+      "downloadCount": 37
     },
     {
       "filename": "Chisa_Suisui_Yangyang_Xuanling_楽山_4.1.0.zip",
@@ -61,8 +61,33 @@
       ],
       "difficulty": "椰果",
       "assetName": "Chisa_Suisui_Yangyang_Xuanling_4.1.0_1f87e949.zip",
-      "downloadCount": 36,
+      "downloadCount": 59,
       "downloadCountOffset": 36
+    },
+    {
+      "filename": "秧千穗·稳定4R_Tomoyo_1.0.0.zip",
+      "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_1.0.0_087521c2.zip",
+      "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Chisa_Suisui_Yangyang_Xuanling_1.0.0_087521c2.zip",
+      "name": "秧千穗·稳定4R",
+      "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n搬运方未独立实测；低容错为整理时保守分类。\n原作者120秒矩阵本地原型单局16106分；秧秧·玄翎3链1精专武、千咲0链1精专武、穗穗0链1精奇幻变奏，固定秧1/千2/穗3，共效未给具体实测数值。投稿包普通客户端仅离线检查，未复测；不保证每局4R。\n基于楽山秧千穗2.0.0改排并沿用识图和队友交接代码；参考Wind #2159、Ken Rurouni #1623。\n\n120 秒矩阵｜穗穗起手，一羽一苍，目标 4R、4 羽重、4 苍重。不是双羽轴。\n1 秧秧·玄翎 / 2 千咲（轻云，无常凶鹭）/ 3 穗穗。开场先切 3。穗穗确认三格芳菲信，千咲锯 E 后点凶鹭；变奏交接核对协奏和头像白圈。秧秧羽重 → R → 湮象风华 → 强化 E → 苍重。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n实战原型一局 16106 分，后三轮穗穗入场均确认金底，四轮结束余约 10 秒。此版优先完整循环，不追求极限补刀。三次金底不代表每段伤害都吃到所有增益。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「秧千穗」2.0.0 改排，参考 WuWaLab 的 Wind #2159 与 Ken Rurouni #1623，沿用部分识图及队友交接代码。\n\n来源：[上游 PR #22](https://github.com/wk321425/coco-ww-char-code/pull/22)\n",
+      "author": "Tomoyo",
+      "version": "1.0.0",
+      "team": "Chisa, Suisui, Yangyang: Xuanling",
+      "members": [
+        "Chisa",
+        "Suisui",
+        "Yangyang: Xuanling"
+      ],
+      "size": 53225,
+      "sizeFormatted": "51.98 KB",
+      "timestamp": 1798809424,
+      "modifiedAt": "2027-01-01T13:17:04.000Z",
+      "scenes": [
+        "矩阵"
+      ],
+      "difficulty": "低容错",
+      "assetName": "Chisa_Suisui_Yangyang_Xuanling_1.0.0_087521c2.zip",
+      "downloadCount": 0
     }
   ]
 }
