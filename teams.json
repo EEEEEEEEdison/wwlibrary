@@ -3,7 +3,7 @@
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
   "totalTeams": 64,
-  "totalCodes": 98,
+  "totalCodes": 99,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -1945,7 +1945,7 @@
         "Rover",
         "Suisui"
       ],
-      "totalCodes": 1,
+      "totalCodes": 2,
       "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Hsin_Rover_Suisui.json",
       "codes": [
         {
@@ -1974,6 +1974,31 @@
           "difficulty": "椰果",
           "assetName": "Hsin_Rover_Suisui_1.1.0_86824ea6.zip",
           "downloadCount": 37
+        },
+        {
+          "filename": "心雷穗·稳定4R_Tomoyo_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Rover_Suisui_1.0.0_156b4d77.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Hsin_Rover_Suisui_1.0.0_156b4d77.zip",
+          "name": "心雷穗·稳定4R",
+          "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n搬运方未独立实测；低容错为整理时保守分类。\n原作者120秒矩阵本地原型单局9847分；心0链1精专武共效126、导电漂泊者2链1精千古洑流145、穗穗0链1精奇幻变奏260，固定心1/雷主2/穗穗3。投稿包普通客户端仅离线检查，未复测；原型记录非保证4R或最低配置。\n基于楽山心雷穗1.1.0；原轴参考长风ei，双亭思路参考jellyjujube012。\n\n120 秒矩阵｜穗穗起手，首轮穿插雷主，目标 4 次万阙垂天落伤。\n1 心（电磁）/ 2 漂泊者（导电）/ 3 穗穗。开场先切 3。穗穗→雷主→穗穗→雷主变奏→心变奏→穗穗。确认协奏和头像后再交接，换波时等新血条。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9847 分，末击时倒计时 90.76 / 59.49 / 32.29 / 2.69 秒。第二轮换怪超出 14 秒参考窗约 0.76 秒。针对凶鹭的额外闪避在投稿版增加标题复核，非通用自动闪避。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「心雷穗」1.1.0（原轴参考长风ei）；首轮穗穗穿插雷主参考 jellyjujube012 的双亭思路。\n\n来源：[上游 PR #22](https://github.com/wk321425/coco-ww-char-code/pull/22)\n",
+          "author": "Tomoyo",
+          "version": "1.0.0",
+          "team": "Hsin, Rover, Suisui",
+          "members": [
+            "Hsin",
+            "Rover",
+            "Suisui"
+          ],
+          "size": 51585,
+          "sizeFormatted": "50.38 KB",
+          "timestamp": 1798809234,
+          "modifiedAt": "2027-01-01T13:13:54.000Z",
+          "scenes": [
+            "矩阵"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Hsin_Rover_Suisui_1.0.0_156b4d77.zip",
+          "downloadCount": 0
         }
       ]
     },
