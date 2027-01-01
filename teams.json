@@ -2,8 +2,8 @@
   "repository": "EEEEEEEEdison/wwlibrary",
   "pageUrl": "https://eeeeeeeedison.github.io/wwlibrary",
   "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams.json",
-  "totalTeams": 64,
-  "totalCodes": 99,
+  "totalTeams": 65,
+  "totalCodes": 100,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3492,6 +3492,44 @@
           "difficulty": "低容错",
           "assetName": "Buling_Carlotta_Shorekeeper_1.0.1_e87df38f.zip",
           "downloadCount": 1
+        }
+      ]
+    },
+    {
+      "team": "Iuno, Lynae, Mornye",
+      "slug": "Iuno_Lynae_Mornye",
+      "members": [
+        "Iuno",
+        "Lynae",
+        "Mornye"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://eeeeeeeedison.github.io/wwlibrary/teams/Iuno_Lynae_Mornye.json",
+      "codes": [
+        {
+          "filename": "月琳莫·稳定4R_Tomoyo_1.0.0.zip",
+          "downloadUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Iuno_Lynae_Mornye_1.0.0_028b7cad.zip",
+          "rawUrl": "https://github.com/EEEEEEEEdison/wwlibrary/releases/download/1/Iuno_Lynae_Mornye_1.0.0_028b7cad.zip",
+          "name": "月琳莫·稳定4R",
+          "description": "【场景】矩阵\n【难度】低容错\n\n【说明】\n搬运方未独立实测；低容错为整理时保守分类。\n原作者120秒矩阵本地原型单局9144分；尤诺0链1精专武、琳奈0链1精停驻之烟、莫宁0链1精异响空灵，固定尤诺1/琳奈2/莫宁3，共效未给具体实测数值。投稿包普通客户端仅离线检查，未复测；不保证每局4R。\n复用或改写楽山日月守、爱琳莫、秧千穗，以及天煞月琳维部分识图逻辑；手法参考Atyro #890、JekaY #451。\n\n120 秒矩阵｜莫宁起手，目标 4 次反演、4R、8 弓 E、4 满月。\n1 尤诺 / 2 琳奈 / 3 莫宁。开场先切 3。莫宁空中反演后交接，琳奈延奏直传尤诺；每轮两次弓 E，满月收尾。共效按能正常循环配置。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9144 分，第 4 次满月后余 4.91 秒。转火、受击或协奏不足会拉长循环，第二轮有增益超窗风险。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n轮转参考 WuWaLab #890（Atyro）、#451（JekaY）；识图和辅助逻辑参考楽山「日月守」「爱琳莫」「秧千穗」、天煞「月琳维」。\n\n来源：[上游 PR #22](https://github.com/wk321425/coco-ww-char-code/pull/22)\n",
+          "author": "Tomoyo",
+          "version": "1.0.0",
+          "team": "Iuno, Lynae, Mornye",
+          "members": [
+            "Iuno",
+            "Lynae",
+            "Mornye"
+          ],
+          "size": 25412,
+          "sizeFormatted": "24.82 KB",
+          "timestamp": 1798809343,
+          "modifiedAt": "2027-01-01T13:15:43.000Z",
+          "scenes": [
+            "矩阵"
+          ],
+          "difficulty": "低容错",
+          "assetName": "Iuno_Lynae_Mornye_1.0.0_028b7cad.zip",
+          "downloadCount": 0
         }
       ]
     }
