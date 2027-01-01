@@ -249,7 +249,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Aemeath_Chisa_Denia_1.0.0_62e90705.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -441,7 +441,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_1.0.0_431bee21.zip",
-          "downloadCount": 39
+          "downloadCount": 40
         },
         {
           "filename": "Augusta_Iuno_Shorekeeper_楽山_2.1.1.zip",
@@ -468,7 +468,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Augusta_Iuno_Shorekeeper_2.1.1_ada75017.zip",
-          "downloadCount": 57,
+          "downloadCount": 59,
           "downloadCountOffset": 35
         }
       ]
@@ -943,7 +943,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Cantarella_Mornye_Phrolova_1.0.0_7f5d3a92.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -1449,7 +1449,7 @@
           ],
           "difficulty": "椰果",
           "assetName": "Denia_Mornye_Qingxiao_1.0.2_c1ce0708.zip",
-          "downloadCount": 54
+          "downloadCount": 55
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -2877,7 +2877,7 @@
           ],
           "difficulty": "高容错",
           "assetName": "Carlotta_Shorekeeper_Zhezhi_1.0.0_7e4d472e.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -3389,7 +3389,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Brant_Lupa_Shorekeeper_1.0.2_08508213.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -3428,7 +3428,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Camellya_Sanhua_Shorekeeper_1.0.0_26e2b0d8.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     },
@@ -3466,7 +3466,7 @@
           ],
           "difficulty": "低容错",
           "assetName": "Buling_Carlotta_Shorekeeper_1.0.1_e87df38f.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ]
     }
